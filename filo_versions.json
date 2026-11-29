@@ -493,11 +493,20 @@
         ]
     },
     "filo_tv": {
-        "version": "1.0.1",
-        "description": "- Fix FXServer crashing when a player seeks or leaves while a YouTube video is streaming, by serving videos in 2 MB ranges",
+        "version": "1.1.0",
+        "description": "- Add automatic yt-dlp updates (`Config.AutoUpdateYtDlp`) and a configurable relay port (`Config.ProxyPort`)\n- Add `Config.KeyGuide` to pick ox_lib text UI or sleepless_prompts for the remote's key guide\n- Add typing and pasting into the screen from the remote\n- Fix the first message to a TV being dropped before its screen loaded\n- Fix Esc opening the pause menu when putting the remote down",
         "changedFiles": [
+            "+web/screen.css",
+            "+web/screen.js",
+            "~client/cl-main.lua",
+            "~config.lua",
             "~fxmanifest.lua",
-            "~server/sv-ytdlp.js"
+            "~server/sv-main.lua",
+            "~server/sv-ytdlp.js",
+            "~web/index.html",
+            "~web/screen.html",
+            "-web/tv.css",
+            "-web/tv.js"
         ]
     },
     "filo_ui": {
