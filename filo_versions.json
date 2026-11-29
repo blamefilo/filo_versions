@@ -280,7 +280,18 @@
         ]
     },
     "filo_manual": {
-        "version": "1.0.0"
+        "version": "1.0.1",
+        "description": "- Fix errors when shifting in vehicles without gear data, and bikes being detected wrong\n- Fix a division by zero on clutch timing\n- Update the version checker",
+        "paid": true,
+        "changedFiles": [
+            "~client/cl-main.lua",
+            "~client/cl-utils.lua",
+            "~fxmanifest.lua",
+            "~server/sv-version.lua",
+            "~shared/sh-utils.lua",
+            "-server/sv-main.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_muffler": {
         "version": "1.1.0",
