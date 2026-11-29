@@ -1,13 +1,10 @@
 {
     "filo_ambulance": {
-        "version": "1.6.2",
-        "description": "- Fix players killed by a long fall going down in mid-air. They now land first, then go into knockout, last stand or death",
+        "version": "1.6.3",
+        "description": "- Update bundled filo_joblib to 1.1.0",
         "paid": true,
         "changedFiles": [
-            "~fxmanifest.lua",
-            "~modules/compatibility/frameworks/qb/client.lua",
-            "~modules/death/client.lua",
-            "~server.lua"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
