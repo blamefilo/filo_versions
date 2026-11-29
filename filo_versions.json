@@ -34,14 +34,15 @@
         "download": "https://github.com/filo-studios/filo_blips/releases/tag/v1.1.0"
     },
     "filo_bolt": {
-        "version": "1.3.0",
-        "description": "- Add a `hubOffset` option to the `Start` export, which puts the camera and lug nuts on the hub of a broken-off wheel",
+        "version": "1.3.1",
+        "description": "- Remove the FiveM Enhanced (gen9) prop copies from the package; only the standard `stream` props ship",
         "paid": true,
         "changedFiles": [
-            "~client/cl-bolt.lua",
-            "~client/cl-camera.lua",
-            "~client/cl-main.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "-stream_enhanced/bolt_01.ydr",
+            "-stream_enhanced/filo_bolt.ytyp",
+            "-stream_enhanced/filo_lugwrench.ydr",
+            "-stream_enhanced/filo_lugwrench.ytyp"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
