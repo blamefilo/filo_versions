@@ -70,6 +70,15 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_christmas": {
+        "version": "1.1.0",
+        "description": "- Add streamed Christmas food and drink props",
+        "changedFiles": [
+            "+stream_enhanced/ (entire folder)",
+            "+stream/ (entire folder)",
+            "~fxmanifest.lua"
+        ]
+    },
     "filo_consumables": {
         "version": "2.5.1",
         "description": "- Add presets for the animation dictionary and clip fields in the creator (`Config.Suggestions.anims`), with clips filtered to the chosen dictionary\n- Fix the creator's preset dropdowns (screen effect, timecycle, camera shake, models, scenarios, items, images, walk style) not opening in-game",
