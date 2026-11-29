@@ -155,19 +155,23 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_duty": {
-        "version": "1.0.0",
+        "version": "1.1.0",
+        "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
         "changedFiles": [
-            "~ README.md",
-            "~ client/cl-main.lua",
-            "~ data/duties.bin",
-            "~ fxmanifest.lua",
-            "- server/storage.lua",
-            "~ server/sv-main.lua",
-            "+ server/sv-storage.lua",
-            "~ server/sv-version.lua",
-            "~ shared/sh-config.lua",
-            "~ shared/sh-init.lua"
-        ]
+            "+bridge/core/client.lua",
+            "+bridge/core/server.lua",
+            "+bridge/core/shared.lua",
+            "+server/sv-storage.lua",
+            "~client/cl-main.lua",
+            "~data/duties.bin",
+            "~fxmanifest.lua",
+            "~server/sv-main.lua",
+            "~server/sv-version.lua",
+            "~shared/sh-config.lua",
+            "~shared/sh-init.lua",
+            "-server/storage.lua"
+        ],
+        "download": "https://github.com/filo-studios/filo_duty/releases/tag/v1.1.0"
     },
     "filo_essentials": {
         "version": "1.0.0"
