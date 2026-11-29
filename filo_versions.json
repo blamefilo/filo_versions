@@ -319,6 +319,16 @@
             "-web/dist/assets/index-DEq4aWvI.js"
         ]
     },
+    "filo_namecheck": {
+        "version": "1.1.0",
+        "description": "- Add a `filo_namecheck` convar and an admin `namecheck on|off` command to turn the name check off",
+        "changedFiles": [
+            "+server/sv-version.lua",
+            "~fxmanifest.lua",
+            "~server.lua"
+        ],
+        "download": "https://github.com/filo-studios/filo_namecheck/releases/tag/v1.1.0"
+    },
     "filo_paychecks": {
         "version": "1.1.0",
         "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
