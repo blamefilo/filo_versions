@@ -233,11 +233,11 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_jack": {
-        "version": "2.1.1",
-        "description": "- Fix the portal package being rejected by leaving the gen9 models out of it",
+        "version": "2.1.2",
+        "description": "- Fix the car snapping when jacked with a wheel broken off: the body now levels and rises smoothly from where it lies\n- Fix the rear wheels being read wrong on four-wheeled vehicles",
         "paid": true,
         "changedFiles": [
-            "~.gitattributes",
+            "~client/cl-physics.lua",
             "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
