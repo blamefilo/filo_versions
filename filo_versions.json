@@ -373,29 +373,11 @@
         ]
     },
     "filo_police": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** The wheel clamp now uses the streamed `filo_prop_clamp` model and `Config.clamp.left` / `Config.clamp.right` placement. Copy the new `Config.clamp` block into your config\n- **Breaking:** Add the `radargun` and `radargun_lcd` items to ox_inventory (see Install)\n- Add dispatch: crime alerts as popups with map blips for on-duty departments, built-in detection (shots, fights, carjackings, car theft, store robberies, explosions, officers down), `/dispatch` for recent alerts and `exports.filo_police:SendAlert` / `Alert`\n- Add dispatch compatibility: robbery scripts made for ps-dispatch, cd_dispatch, qs-dispatch, rcore_dispatch, core_dispatch, tk_dispatch, linden_outlawalert or qb-policejob work with no changes (`Config.dispatch.compat`)\n- Add radar guns, a tripod radar and patrol car radar, with streamed props (`Config.radar`)\n- Add `/callsign`, kept in character metadata (`Config.callsign`)\n- Add vehicle seizing from the vehicle target, with impound or seizure, garage support and `/seized` to list and release (`Config.seize`)\n- Add a bodycam and dashcam recorder with replays (`Config.recorder`)\n- Add jail extras and mugshots\n- Add `keyGuide` to pick sleepless_prompts or ox_lib text UI for key prompts\n- Update bundled filo_joblib to 1.1.0",
+        "version": "2.0.1",
+        "description": "- Update bundled filo_joblib to 1.1.1",
         "paid": true,
         "changedFiles": [
-            "+client/ (11 files)",
-            "+server/ (6 files)",
-            "+stream/ (7 files)",
-            "+web/ (7 files)",
-            "~client/ (7 files)",
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~INSTALL.md",
-            "~locales/en.json",
-            "~server/clamp.lua",
-            "~server/inmates.lua",
-            "~server/jail.lua",
-            "~server/mdt.lua",
-            "~server/points.lua",
-            "~web/dist/index.html",
-            "-stream/clamp.ydr",
-            "-stream/police.ytyp",
-            "-web/dist/assets/index-BrIZhyGP.js",
-            "-web/dist/assets/index-Cc2NJ9gg.css"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
