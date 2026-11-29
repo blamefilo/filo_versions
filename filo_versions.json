@@ -266,14 +266,17 @@
         ]
     },
     "filo_loadingscreen": {
-        "version": "1.0.1",
-        "description": "- Change the screen to a minified build and drop the background blur for better performance\n- Fix the top of the loading percentage and title being cut off",
+        "version": "1.1.0",
+        "description": "- Add a remembered volume and mute per player, a volume slider and Up / Down keys for the music\n- Change the media folder to `web/dist/media/`, with `web/dist/config.js` as the file to edit\n- Fix songs failing silently: the console now logs the path it couldn't load",
         "changedFiles": [
-            "+web/ (8 files)",
-            "~.gitattributes",
+            "+web/dist/assets/index-C1TokcZz.js",
+            "+web/dist/assets/index-DFGEtwrA.css",
+            "+web/dist/media/README.txt",
             "~fxmanifest.lua",
-            "~web/index.html",
-            "~web/style.css"
+            "~web/dist/config.js",
+            "~web/dist/index.html",
+            "-web/dist/assets/index-Izhfo7O9.js",
+            "-web/dist/assets/index-rOskrc45.css"
         ]
     },
     "filo_manual": {
