@@ -539,6 +539,14 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_weather": {
+        "version": "1.1.0",
+        "description": "- Add `/setweather`, `/settime` and `/freezetime` admin commands",
+        "changedFiles": [
+            "~fxmanifest.lua",
+            "~server/sv-commands.lua"
+        ]
+    },
     "filo_weed": {
         "version": "1.0.0"
     }
