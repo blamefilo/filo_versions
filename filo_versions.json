@@ -109,22 +109,29 @@
         ]
     },
     "filo_doj": {
-        "version": "1.2.0",
-        "description": "- Add evidence boards placed in `/dojcreator`, as a floating screen or a TV prop, where players with the point's jobs draw and pin images and videos (`Config.Boards`)\n- Add rotation, tilt and height controls with a live preview when placing a board\n- Add `Config.MicEffect` to tune or turn off the PA speaker sound in microphone zones\n- Change the creator to load faster with a minified UI",
+        "version": "2.0.0",
+        "description": "- **Breaking:** The Justice app is no longer on sd-tablet. Judges and lawyers use **DOJ computers** (a monitor or laptop placed with `/dojcreator`) instead; place at least one after updating. The `Devices` config key is gone\n- Add DOJ computers: monitors and laptops placed in the courthouse that open the DOJ app (`Config.Terminals`)\n- Add jury trials: the judge opens a session for a case, summons jurors from the jury box, jurors vote on their own screen and get paid when the verdict is recorded (`Config.Jury`, `/juryvote`)\n- Add court screens (`screen` points) that show the live session: case, phase, witness on the stand, objections, jury votes and verdict\n- Add objections from a DOJ computer or `/objection <kind>`, with a cooldown per lawyer\n- Add terminals linked to an evidence board, so it can be viewed and edited from a desk\n- Add `PlaceGap` and Alt + scroll to set the gap to the wall while placing boards, laptops and screens",
         "changedFiles": [
-            "+client/board.lua",
-            "+server/boards.lua",
-            "+web/ (22 files)",
-            "~.gitattributes",
+            "+client/session.lua",
+            "+server/session.lua",
+            "+web/ (7 files)",
+            "~client/board.lua",
             "~client/creator.lua",
             "~client/main.lua",
             "~config.lua",
             "~fxmanifest.lua",
+            "~INSTALL.md",
+            "~server/boards.lua",
+            "~server/court.lua",
             "~server/points.lua",
-            "~web/creator/app.js",
-            "~web/creator/icons.js",
-            "~web/creator/index.html",
-            "~web/index.html"
+            "~web/dist/board/index.html",
+            "~web/dist/creator/index.html",
+            "~web/dist/icon.svg",
+            "~web/dist/index.html",
+            "-web/dist/assets/index-B39DwSqZ.js",
+            "-web/dist/assets/index-C9OgrUQE.css",
+            "-web/dist/assets/index-CStgizG1.js",
+            "-web/dist/assets/index-Xoihv0cS.css"
         ]
     },
     "filo_drugscreator": {
