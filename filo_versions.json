@@ -194,7 +194,15 @@
         "version": "1.0.1"
     },
     "filo_interactions": {
-        "version": "1.0.0"
+        "version": "1.1.0",
+        "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
+        "changedFiles": [
+            "+bridge/core/client.lua",
+            "+bridge/core/server.lua",
+            "+bridge/core/shared.lua",
+            "~client/cl-utils.lua",
+            "~fxmanifest.lua"
+        ]
     },
     "filo_itemdrops": {
         "version": "1.0.1",
