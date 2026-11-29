@@ -249,20 +249,17 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_joblib": {
-        "version": "1.1.0",
-        "description": "- Add QBCore and ESX support next to Qbox. The framework is picked automatically, and the framework code is in the editable `bridge/` folder\n- Fix carries and escorts staying attached when either player logs out to the character menu or the other player disappears",
+        "version": "1.1.1",
+        "description": "- Remove the FiveM Enhanced (gen9) prop copies from the package; only the standard `stream` props ship",
         "changedFiles": [
-            "+bridge/client.lua",
-            "+bridge/server.lua",
-            "+server/sv-version.lua",
-            "~client/interactions.lua",
-            "~client/utils.lua",
+            "+client/propedit.lua",
+            "+stream/ (entire folder)",
+            "~client/cuffs.lua",
+            "~client/restraints.lua",
+            "~client/tracking.lua",
+            "~config.lua",
             "~fxmanifest.lua",
-            "~server/cuffs.lua",
-            "~server/gps.lua",
-            "~server/interactions.lua",
-            "~server/tracking.lua",
-            "~server/utils.lua"
+            "~server/restraints.lua"
         ]
     },
     "filo_keybinds": {
