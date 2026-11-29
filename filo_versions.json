@@ -286,6 +286,19 @@
         "version": "1.1.0",
         "description": "- Refactor vehicle state management and update version checker"
     },
+    "filo_multicharacter": {
+        "version": "1.0.1",
+        "description": "- Fix the logo staying visible behind the opening shutter",
+        "changedFiles": [
+            "+web/dist/assets/index-Cl0DFTec.js",
+            "+web/dist/assets/index-CPMEV3Gn.css",
+            "~fxmanifest.lua",
+            "~web/dist/index.html",
+            "~web/src/components/Shutter.tsx",
+            "-web/dist/assets/index-6CC06_hM.css",
+            "-web/dist/assets/index-DEq4aWvI.js"
+        ]
+    },
     "filo_paychecks": {
         "version": "1.0.0"
     },
