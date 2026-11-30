@@ -398,15 +398,14 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_radio": {
-        "version": "1.1.0",
-        "description": "- Add a `Handheld at mouth` talk animation\n- Add per-animation prop placement: `prop` in `Config.Animations` can be a table with `offset`, `rotation` and `bone`\n- Rework the radio look into a realistic duty handheld with an amber backlit screen, speaker grille and rubber keys\n- Change the radio's top plate to show `Config.Branding.name`\n- Change the transmit-off sound to a cleaner double beep\n- Remove the `Handheld (VS Radio)` animation",
+        "version": "1.1.1",
+        "description": "- Change the shoulder mic animation to never spawn the handheld radio prop or play the hold-up animation\n- Change the radio UI to load faster and drop the blurred backdrop\n- Fix players being able to open the radio or talk on it while dead, downed or unconscious",
         "changedFiles": [
+            "+web/dist/assets/index-CsnxnPD4.js",
+            "+web/dist/assets/index-Cuuu2yGE.css",
+            "+web/dist/index.html",
             "~client/main.lua",
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~web/app.js",
-            "~web/index.html",
-            "~web/style.css"
+            "~fxmanifest.lua"
         ]
     },
     "filo_radiostation": {
