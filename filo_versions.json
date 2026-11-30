@@ -314,16 +314,17 @@
         "download": "https://github.com/filo-studios/filo_muffler/releases/tag/v1.2.0"
     },
     "filo_multicharacter": {
-        "version": "1.0.1",
-        "description": "- Fix the logo staying visible behind the opening shutter",
+        "version": "1.0.2",
+        "description": "- Fix players keeping access to characters above their slot limit after `Config.Slots` or `Config.PlayerSlots` is lowered: those characters now show as locked and can only be deleted",
         "changedFiles": [
-            "+web/dist/assets/index-Cl0DFTec.js",
-            "+web/dist/assets/index-CPMEV3Gn.css",
+            "+web/dist/assets/index-Co1utkZv.js",
             "~fxmanifest.lua",
+            "~server/main.lua",
             "~web/dist/index.html",
-            "~web/src/components/Shutter.tsx",
-            "-web/dist/assets/index-6CC06_hM.css",
-            "-web/dist/assets/index-DEq4aWvI.js"
+            "~web/src/App.tsx",
+            "~web/src/lib/types.ts",
+            "~web/src/views/Detail.tsx",
+            "-web/dist/assets/index-Cl0DFTec.js"
         ]
     },
     "filo_namecheck": {
