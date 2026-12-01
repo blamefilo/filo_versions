@@ -12,13 +12,12 @@
         "version": "1.0.0"
     },
     "filo_appearance": {
-        "version": "1.8.0",
-        "description": "- Add `/resetfade` so players can remove their own hair fade and pick a new one (`Config.ResetFadeCommand`)\n- Add `/resetfadeall` for admins to remove the hair fade from every player, offline players included (`Config.ResetFadeAllAce`)",
+        "version": "1.8.1",
+        "description": "- Fix the hair fade being put back while the appearance menu is open\n- Fix tattoos from the tattoo script showing in the appearance menu: they are hidden while editing and come back once the menu closes",
         "changedFiles": [
-            "~client/outfits.lua",
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~server/main.lua"
+            "~client/appearance.lua",
+            "~client/menu.lua",
+            "~fxmanifest.lua"
         ]
     },
     "filo_blips": {
