@@ -256,17 +256,14 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_joblib": {
-        "version": "1.1.1",
-        "description": "- Remove the FiveM Enhanced (gen9) prop copies from the package; only the standard `stream` props ship",
+        "version": "1.1.2",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)\n- Fix cuffs, head bag, gag and ankle tracker props failing to show right after a resource restart",
         "changedFiles": [
-            "+client/propedit.lua",
-            "+stream/ (entire folder)",
+            "+!INSTALLATION/ (entire folder)",
             "~client/cuffs.lua",
             "~client/restraints.lua",
             "~client/tracking.lua",
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~server/restraints.lua"
+            "~fxmanifest.lua"
         ]
     },
     "filo_keybinds": {
