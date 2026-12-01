@@ -12,12 +12,12 @@
         "version": "1.0.0"
     },
     "filo_appearance": {
-        "version": "1.8.1",
-        "description": "- Fix the hair fade being put back while the appearance menu is open\n- Fix tattoos from the tattoo script showing in the appearance menu: they are hidden while editing and come back once the menu closes",
+        "version": "1.8.2",
+        "description": "- Fix hair fades saved by illenium-appearance (as a hair tattoo) not being read as the hair fade: they now show in the barber and save in the new format\n- Fix `/resetfade` and `/resetfadeall` not removing hair fades saved by illenium-appearance",
         "changedFiles": [
             "~client/appearance.lua",
-            "~client/menu.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~server/main.lua"
         ]
     },
     "filo_blips": {
