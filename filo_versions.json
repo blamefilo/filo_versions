@@ -74,12 +74,18 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_christmas": {
-        "version": "1.1.0",
-        "description": "- Add streamed Christmas food and drink props",
+        "version": "1.2.0",
+        "description": "- Add a streamed stocking prop for the sock hunt (`Config.Socks.model`)\n- Add streamed gift box props, placed around each Christmas tree by the new `Config.Trees.gifts` list (set it to `{}` for none). Each one can be targeted to check under the tree\n- Change the air drop crate to a giant gift box (`Config.Airdrop.crateModel`)\n- Add `Config.Santa.fallbackModel`, used when the Santa ped model isn't streamed",
         "changedFiles": [
-            "+stream_enhanced/ (entire folder)",
-            "+stream/ (entire folder)",
-            "~fxmanifest.lua"
+            "+c.tmp",
+            "+stream_enhanced/ (7 files)",
+            "+stream/ (7 files)",
+            "~client/cl-santa.lua",
+            "~client/cl-trees.lua",
+            "~fxmanifest.lua",
+            "~shared/sh-config.lua",
+            "~stream_enhanced/ (13 files)",
+            "~stream/ (13 files)"
         ]
     },
     "filo_consumables": {
