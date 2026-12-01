@@ -393,11 +393,17 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_police": {
-        "version": "2.0.1",
-        "description": "- Update bundled filo_joblib to 1.1.1",
+        "version": "2.0.2",
+        "description": "- Update bundled filo_joblib to 1.1.2\n- Change the default `logo` to the Filo Scripts logo, and turn on the Mission Row PD points and `confiscate.all` (booking takes every item except `keep`) by default\n- Change the clamp and radar props with re-exported models\n- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)\n- Fix wheel clamps not coming back on a clamped vehicle taken out of a garage\n- Fix the clamp prop staying behind for a moment when a clamped vehicle is stored or deleted\n- Fix clamp and vehicle radar props failing to load (`invalid model`) right after a resource restart",
         "paid": true,
         "changedFiles": [
-            "~fxmanifest.lua"
+            "+!INSTALLATION/ (entire folder)",
+            "~client/clamp.lua",
+            "~client/vehradarprops.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/clamp.lua",
+            "~stream/ (7 files)"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
