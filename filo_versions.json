@@ -587,5 +587,22 @@
     },
     "filo_weed": {
         "version": "1.0.0"
+    },
+    "filo_wheelchains": {
+        "version": "1.0.1",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item image, README)\n- Fix chains failing to load or picking the wrong size right after a resource restart",
+        "paid": true,
+        "changedFiles": [
+            "+!INSTALLATION/2_items/ox_inventory/items.lua",
+            "+!INSTALLATION/2_items/qb-core/items.lua",
+            "+!INSTALLATION/3_images/wheelchains.png",
+            "+!INSTALLATION/README.md",
+            "~client/cl-props.lua",
+            "~fxmanifest.lua",
+            "~shared/sh-config.lua",
+            "-install/items.lua",
+            "-install/wheelchains.png"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
     }
 }
