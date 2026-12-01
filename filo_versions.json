@@ -201,21 +201,16 @@
         ]
     },
     "filo_firefighter": {
-        "version": "2.1.0",
-        "description": "- Add responsible departments per fire location in `/firecreator`: only those departments get the dispatch and blips, and automatic fires only start there while enough of them are on duty (`Config.autoFires.minOnDuty`)\n- Change the creator and HUD to load faster with a minified UI",
+        "version": "2.1.1",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, job setup, README)\n- Fix the SCBA tank and hose nozzle props failing to load right after a resource restart",
         "paid": true,
         "changedFiles": [
-            "+web/ (9 files)",
-            "~.gitattributes",
-            "~client/fires.lua",
-            "~config.lua",
+            "+!INSTALLATION/ (entire folder)",
+            "~client/equipment.lua",
+            "~client/hose.lua",
             "~fxmanifest.lua",
-            "~server/fires.lua",
-            "~server/locations.lua",
-            "~shared/departments.lua",
-            "~shared/fires.lua",
-            "~web/app.js",
-            "~web/index.html"
+            "~server/equipment.lua",
+            "-!INSTALLATION/ (6 files)"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
