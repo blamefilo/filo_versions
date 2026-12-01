@@ -372,21 +372,17 @@
         "version": "1.0.0"
     },
     "filo_plushies": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** The resource is renamed from `filo_carry` to `filo_plushies`. Rename the folder, update your `ensure`, and change item exports to `client = { export = 'filo_plushies.useItem' }`\n- Add the Nailong plush (`nailong` item)\n- Change the store keybind to `filo_plushies_store`, so players who changed the store key have to rebind it",
+        "version": "2.1.0",
+        "description": "- Add six Christmas plushies: `filo_plush_snowman`, `filo_plush_reindeer`, `filo_plush_penguin`, `filo_plush_santabear`, `filo_plush_gingerbread` and `filo_plush_tree`\n- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)\n- Fix carried plushies not showing right after a resource restart",
+        "paid": true,
         "changedFiles": [
-            "+stream/ (entire folder)",
-            "~client/cl_main.lua",
-            "~client/cl_selector.lua",
+            "+!INSTALLATION/ (entire folder)",
+            "+stream/ (7 files)",
+            "~client/cl_carry.lua",
             "~config.lua",
-            "~fxmanifest.lua",
-            "~server/sv-version.lua",
-            "~web/index.html",
-            "-stream/[plush]/ella_plush_sit.ydr",
-            "-stream/[plush]/ella_plush.ydr",
-            "-stream/[plush]/ella_plush+hidr.ytd",
-            "-stream/[plush]/plush.ytyp"
-        ]
+            "~fxmanifest.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_police": {
         "version": "2.0.1",
