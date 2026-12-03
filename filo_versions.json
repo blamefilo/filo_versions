@@ -276,8 +276,8 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_jack": {
-        "version": "2.1.4",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)\n- Fix jack props failing to load right after a resource restart",
+        "version": "3.0.0",
+        "description": "- **Breaking:** `Config.KeyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the guide falls back to ox_lib text UI\n- Change the default `Config.KeyGuide` to `'prompts'`",
         "paid": true,
         "changedFiles": [
             "+!INSTALLATION/2_items/ox_inventory/items.lua",
@@ -285,8 +285,10 @@
             "+!INSTALLATION/3_images/floor_jack.png",
             "+!INSTALLATION/3_images/vehicle_jack.png",
             "+!INSTALLATION/README.md",
+            "~client/cl-main.lua",
             "~client/cl-props.lua",
             "~fxmanifest.lua",
+            "~shared/sh-config.lua",
             "-INSTALL/item images/floor_jack.png",
             "-INSTALL/item images/vehicle_jack.png",
             "-INSTALL/ox_inventory.txt"
