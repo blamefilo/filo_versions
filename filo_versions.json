@@ -626,6 +626,17 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_vipzones": {
+        "version": "2.0.0",
+        "description": "- **Breaking:** `keyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the creator falls back to ox_lib text UI",
+        "paid": true,
+        "changedFiles": [
+            "~client/creator.lua",
+            "~config.lua",
+            "~fxmanifest.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_weather": {
         "version": "1.2.0",
         "description": "- Add `Config.SnowTexture` to replace the falling snowflakes with your own sprite sheet, shipped with Christmas tree and snowflake shapes",
