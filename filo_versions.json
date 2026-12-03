@@ -360,15 +360,10 @@
         "version": "1.0.0"
     },
     "filo_plushies": {
-        "version": "3.0.0",
-        "description": "- **Breaking:** `filo_prompts` replaces `sleepless_prompts` as a dependency. Install it and start it before this resource\n- Change the store and selector prompts to show with `filo_prompts`",
+        "version": "3.0.1",
+        "description": "- Update bundled filo_prompts to 1.1.0",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/ (entire folder)",
-            "+stream/ (7 files)",
-            "~client/cl_carry.lua",
-            "~client/cl_main.lua",
-            "~config.lua",
             "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
