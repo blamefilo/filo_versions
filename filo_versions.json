@@ -604,13 +604,15 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_vehiclekeys": {
-        "version": "3.1.1",
-        "description": "- Fix \"Tried to access invalid entity\" console errors when ambient traffic despawns right after spawning",
+        "version": "4.0.0",
+        "description": "- **Breaking:** `filo_prompts` replaces `sleepless_prompts` as a dependency. Install it and start it before this resource\n- Change the in-vehicle and locksmith prompts to show with `filo_prompts`\n- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images)",
         "paid": true,
         "changedFiles": [
+            "+!INSTALLATION/ (entire folder)",
+            "~client/cl-utils.lua",
             "~fxmanifest.lua",
-            "~server/classes/keys.lua",
-            "~server/sv-worldlocks.lua"
+            "~shared/sh-config.lua",
+            "-INSTALL/ (entire folder)"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
