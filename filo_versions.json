@@ -458,19 +458,23 @@
         "version": "1.0.0"
     },
     "filo_rewards": {
-        "version": "1.3.0",
-        "description": "- Add QBCore and ESX support next to Qbox. `Config.Framework = 'auto'` picks the started framework, or set `'qbx'`, `'qb'` or `'esx'`\n- Add vehicle rewards on QBCore (`player_vehicles`, in `Config.VehicleGarage`) and ESX (`owned_vehicles`)\n- Change Tebex vehicle packages on ESX to match esx_vehicleshop's `vehicles` table, or the spawn model when that table doesn't exist\n- Remove the hard `qbx_core` dependency",
+        "version": "1.4.0",
+        "description": "- Add daily passes: a **Passes** tab with a calendar where players claim one reward a day (cash, coins, items or a vehicle). Set them up in `Config.DailyPasses`, as many as you like\n- Add the Tebex command `filo_rewards_dailypass {id} {transaction} <pass id> {purchaseQuantity}`. A pass bought while one is running starts the day after it ends\n- Add `/givedailypass [id] [pass]` for admins\n- Add a login reminder when today's pass reward is waiting",
         "paid": true,
         "changedFiles": [
-            "+bridge/client.lua",
-            "+bridge/server.lua",
+            "+server/dailypass.lua",
+            "+web/dist/assets/index-BaJ5V8MQ.css",
+            "+web/dist/assets/index-C59O2AD9.js",
             "~client/main.lua",
             "~fxmanifest.lua",
             "~server/core.lua",
             "~server/main.lua",
             "~server/shop.lua",
-            "~server/tebex.lua",
-            "~shared/config.lua"
+            "~shared/config.lua",
+            "~sql/install.sql",
+            "~web/dist/index.html",
+            "-web/dist/assets/index-BTWh5qzJ.css",
+            "-web/dist/assets/index-Dhe9MWTK.js"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
