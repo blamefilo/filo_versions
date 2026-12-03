@@ -132,22 +132,14 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_consumables": {
-        "version": "2.5.1",
-        "description": "- Add presets for the animation dictionary and clip fields in the creator (`Config.Suggestions.anims`), with clips filtered to the chosen dictionary\n- Fix the creator's preset dropdowns (screen effect, timecycle, camera shake, models, scenarios, items, images, walk style) not opening in-game",
+        "version": "3.0.0",
+        "description": "- **Breaking:** `filo_prompts` replaces `sleepless_prompts` as a dependency. Install it and start it before this resource\n- Change the hold and carry controls to show with `filo_prompts`",
         "paid": true,
         "changedFiles": [
-            "+web/dist/assets/index-CxpDLe6Y.js",
-            "+web/dist/assets/index-D9dZCvKj.css",
-            "+web/src/lib/Combo.svelte",
+            "~client/cl_hold.lua",
+            "~client/cl_share.lua",
             "~config.lua",
-            "~fxmanifest.lua",
-            "~web/dist/index.html",
-            "~web/src/App.svelte",
-            "~web/src/lib/Field.svelte",
-            "~web/src/lib/schemas.js",
-            "~web/src/style.css",
-            "-web/dist/assets/index-BMPZ_eTn.js",
-            "-web/dist/assets/index-C0RKkObK.css"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
