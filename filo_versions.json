@@ -236,16 +236,12 @@
         ]
     },
     "filo_firefighter": {
-        "version": "2.1.1",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, job setup, README)\n- Fix the SCBA tank and hose nozzle props failing to load right after a resource restart",
+        "version": "2.2.0",
+        "description": "- Change the control prompts to use `filo_prompts` when it runs (ox_lib text UI otherwise)",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/ (entire folder)",
-            "~client/equipment.lua",
-            "~client/hose.lua",
-            "~fxmanifest.lua",
-            "~server/equipment.lua",
-            "-!INSTALLATION/ (6 files)"
+            "~client/controlprompts.lua",
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
