@@ -74,18 +74,15 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_christmas": {
-        "version": "1.2.0",
-        "description": "- Add a streamed stocking prop for the sock hunt (`Config.Socks.model`)\n- Add streamed gift box props, placed around each Christmas tree by the new `Config.Trees.gifts` list (set it to `{}` for none). Each one can be targeted to check under the tree\n- Change the air drop crate to a giant gift box (`Config.Airdrop.crateModel`)\n- Add `Config.Santa.fallbackModel`, used when the Santa ped model isn't streamed",
+        "version": "1.3.0",
+        "description": "- Add filo_weather support for `Config.Weather`: auto-detect now picks it first and puts every region on snow for the event (or set `script = 'filo'`)\n- Add qb-core item definitions and inventory images to the install folder\n- Move the install files to `!INSTALLATION`, with a step-by-step README\n- Fix forced snow doing nothing when the weather script starts after filo_christmas",
         "changedFiles": [
-            "+c.tmp",
-            "+stream_enhanced/ (7 files)",
-            "+stream/ (7 files)",
-            "~client/cl-santa.lua",
-            "~client/cl-trees.lua",
+            "+!INSTALLATION/ (entire folder)",
             "~fxmanifest.lua",
+            "~server/sv-gifts.lua",
+            "~server/sv-weather.lua",
             "~shared/sh-config.lua",
-            "~stream_enhanced/ (13 files)",
-            "~stream/ (13 files)"
+            "-install/items.lua"
         ]
     },
     "filo_clamp": {
