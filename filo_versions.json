@@ -561,11 +561,11 @@
         "version": "1.0.0"
     },
     "filo_tray": {
-        "version": "1.1.0",
-        "description": "- Add an admin `Edit item offsets` target option on trays: move an item prop with object_gizmo and copy its `Config.ItemProps` line\n- Add Burger Shot, Cluckin Bell, Drinks, Office and Display tray types to `Config.Trays`",
+        "version": "2.0.0",
+        "description": "- **Breaking:** `Config.KeyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the guide falls back to ox_lib text UI",
         "paid": true,
         "changedFiles": [
-            "~client/cl_main.lua",
+            "~client/cl_placer.lua",
             "~config.lua",
             "~fxmanifest.lua"
         ],
