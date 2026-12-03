@@ -113,8 +113,8 @@
         ]
     },
     "filo_clamp": {
-        "version": "1.0.1",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item image, README)\n- Fix clamps not coming back on a clamped vehicle taken out of a garage\n- Fix the clamp prop staying behind for a moment when a clamped vehicle is stored or deleted\n- Fix the clamp prop failing to load (`invalid model`) right after a resource restart",
+        "version": "1.0.2",
+        "description": "- Change the wheel clamp model to a lighter re-export\n- Fix the ox_inventory item snippet pointing `wheelclamp` at `filo_police.wheelclamp` instead of `filo_clamp.wheelclamp`",
         "paid": true,
         "changedFiles": [
             "+!INSTALLATION/2_items/ox_inventory/items.lua",
@@ -124,6 +124,8 @@
             "~client/clamp.lua",
             "~fxmanifest.lua",
             "~server/clamp.lua",
+            "~stream/filo_clamp_props.ytyp",
+            "~stream/filo_prop_clamp.ydr",
             "-stream_enhanced/filo_clamp_props.ytyp",
             "-stream_enhanced/filo_prop_clamp.ydr"
         ],
