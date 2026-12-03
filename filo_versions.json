@@ -404,6 +404,15 @@
     "filo_progressbar": {
         "version": "1.0.0"
     },
+    "filo_prompts": {
+        "version": "1.1.0",
+        "description": "- Add `disabled = true` on a prompt: it shows dimmed and its key does nothing",
+        "changedFiles": [
+            "~client/main.lua",
+            "~fxmanifest.lua",
+            "~web/index.html"
+        ]
+    },
     "filo_radialmenu": {
         "version": "1.1.1",
         "description": "- Fix the top of the highlighted option's icon being cut off",
