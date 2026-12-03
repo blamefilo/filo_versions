@@ -613,15 +613,11 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_vehiclekeys": {
-        "version": "4.0.0",
-        "description": "- **Breaking:** `filo_prompts` replaces `sleepless_prompts` as a dependency. Install it and start it before this resource\n- Change the in-vehicle and locksmith prompts to show with `filo_prompts`\n- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images)",
+        "version": "4.0.1",
+        "description": "- Update bundled filo_prompts to 1.1.0",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/ (entire folder)",
-            "~client/cl-utils.lua",
-            "~fxmanifest.lua",
-            "~shared/sh-config.lua",
-            "-INSTALL/ (entire folder)"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
