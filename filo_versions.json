@@ -274,14 +274,15 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_joblib": {
-        "version": "1.1.2",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)\n- Fix cuffs, head bag, gag and ankle tracker props failing to show right after a resource restart",
+        "version": "1.2.0",
+        "description": "- Change carry, escort and request prompts to use `filo_prompts` when it runs (ox_lib otherwise)\n- Update the rope, gag, head bag and ankle tracker props",
         "changedFiles": [
-            "+!INSTALLATION/ (entire folder)",
-            "~client/cuffs.lua",
-            "~client/restraints.lua",
-            "~client/tracking.lua",
-            "~fxmanifest.lua"
+            "~client/interactions.lua",
+            "~fxmanifest.lua",
+            "~stream/filo_ankle_tracker.ydr",
+            "~stream/filo_joblib_props.ytyp",
+            "~stream/filo_prop_gag.ydr",
+            "~stream/filo_prop_headbag.ydr"
         ]
     },
     "filo_keybinds": {
