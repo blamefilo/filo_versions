@@ -627,19 +627,12 @@
         "version": "1.0.0"
     },
     "filo_wheelchains": {
-        "version": "1.0.1",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item image, README)\n- Fix chains failing to load or picking the wrong size right after a resource restart",
+        "version": "1.1.0",
+        "description": "- Change grip for unchained wheels on mud and snow to come from `filo_vehiclephysics` when it is running, so the two no longer cut grip twice",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/2_items/ox_inventory/items.lua",
-            "+!INSTALLATION/2_items/qb-core/items.lua",
-            "+!INSTALLATION/3_images/wheelchains.png",
-            "+!INSTALLATION/README.md",
-            "~client/cl-props.lua",
-            "~fxmanifest.lua",
-            "~shared/sh-config.lua",
-            "-install/items.lua",
-            "-install/wheelchains.png"
+            "~client/cl-grip.lua",
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     }
