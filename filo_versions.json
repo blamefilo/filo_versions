@@ -570,6 +570,17 @@
     "filo_tow": {
         "version": "1.0.0"
     },
+    "filo_tray": {
+        "version": "1.1.0",
+        "description": "- Add an admin `Edit item offsets` target option on trays: move an item prop with object_gizmo and copy its `Config.ItemProps` line\n- Add Burger Shot, Cluckin Bell, Drinks, Office and Display tray types to `Config.Trays`",
+        "paid": true,
+        "changedFiles": [
+            "~client/cl_main.lua",
+            "~config.lua",
+            "~fxmanifest.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_tricy": {
         "version": "1.1.0",
         "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
