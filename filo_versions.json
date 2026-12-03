@@ -13,28 +13,12 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_ambulance": {
-        "version": "1.7.0",
-        "description": "- Add casts: EMS put an arm or leg in a cast with the `cast` item (target \"Apply cast\"). A leg cast limps like a hurt leg, an arm cast sways aim and blocks weapons. It comes off after the minutes the medic picks or when EMS remove it, and survives relogs (`Config.casts`)\n- Add the IV pole: use the `iv_pole` item to stand one up, then EMS hook the closest patient to it. They heal slowly while they stay in range (`Config.ivPole`)\n- Add EMS \"Give crutch\", which hands a crutch from the medic to a patient (`Config.mobility.crutch.medicGives`)\n- Add a second crutch in the left hand while a leg is in a cast (`pairWithLegCast`)\n- Add `/ambprop crutch|crutchleft|armcast|legcast` (admin) to line up the props with object_gizmo\n- Change the crutch to Filo's own streamed `filo_prop_crutch` model\n- Fix the pharmacy taking money from players who had no room for what they bought",
+        "version": "1.8.0",
+        "description": "- Change the creator's control prompts to use `filo_prompts` when it runs (ox_lib text UI otherwise)\n- Update bundled filo_joblib to 1.2.0",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/3_images/wheelchair.png",
-            "+modules/casts/client.lua",
-            "+modules/casts/propedit.lua",
-            "+modules/casts/server.lua",
-            "+modules/ivpole/client.lua",
-            "+modules/ivpole/server.lua",
-            "+stream/filo_ambulance_props.ytyp",
-            "+stream/filo_prop_cast_arm.ydr",
-            "+stream/filo_prop_cast_leg.ydr",
-            "+stream/filo_prop_crutch.ydr",
-            "+stream/filo_prop_iv_pole.ydr",
-            "~!INSTALLATION/2_items/ox_inventory/items.lua",
-            "~!INSTALLATION/2_items/qb-core/items.lua",
-            "~config.lua",
             "~fxmanifest.lua",
-            "~locales/ (entire folder)",
-            "~modules/ (7 files)",
-            "~server.lua"
+            "~modules/creator/client.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
