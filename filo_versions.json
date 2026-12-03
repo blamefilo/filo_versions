@@ -104,15 +104,12 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_christmas": {
-        "version": "1.3.0",
-        "description": "- Add filo_weather support for `Config.Weather`: auto-detect now picks it first and puts every region on snow for the event (or set `script = 'filo'`)\n- Add qb-core item definitions and inventory images to the install folder\n- Move the install files to `!INSTALLATION`, with a step-by-step README\n- Fix forced snow doing nothing when the weather script starts after filo_christmas",
+        "version": "1.3.1",
+        "description": "- Fix players collecting the same sock or checking the same tree twice by sending its number in another form",
         "changedFiles": [
-            "+!INSTALLATION/ (entire folder)",
             "~fxmanifest.lua",
-            "~server/sv-gifts.lua",
-            "~server/sv-weather.lua",
-            "~shared/sh-config.lua",
-            "-install/items.lua"
+            "~server/sv-socks.lua",
+            "~server/sv-trees.lua"
         ]
     },
     "filo_clamp": {
