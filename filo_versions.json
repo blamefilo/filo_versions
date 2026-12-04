@@ -88,12 +88,12 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_christmas": {
-        "version": "1.3.1",
-        "description": "- Fix players collecting the same sock or checking the same tree twice by sending its number in another form",
+        "version": "1.3.2",
+        "description": "- Move every sock to a new outdoor spot (found counts carry over by number, so finds may map to different spots)\n- Fix socks spawning inside interiors: a `Config.Socks.locations` entry inside an interior is now skipped with an F8 warning",
         "changedFiles": [
+            "~client/cl-socks.lua",
             "~fxmanifest.lua",
-            "~server/sv-socks.lua",
-            "~server/sv-trees.lua"
+            "~shared/sh-config.lua"
         ]
     },
     "filo_clamp": {
