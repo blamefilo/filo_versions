@@ -276,17 +276,16 @@
         ]
     },
     "filo_loadingscreen": {
-        "version": "1.1.0",
-        "description": "- Add a remembered volume and mute per player, a volume slider and Up / Down keys for the music\n- Change the media folder to `web/dist/media/`, with `web/dist/config.js` as the file to edit\n- Fix songs failing silently: the console now logs the path it couldn't load",
+        "version": "1.2.0",
+        "description": "- Add holiday themes for Halloween, Thanksgiving, Christmas, New Year and Valentine's Day, each with its own colours, greeting and falling snow, leaves, embers, confetti or hearts\n- Add `holiday` to pick a theme by date (`'auto'`), force one by name, or turn them off with `false`\n- Add `holidays` to change each theme's dates, effect and branding, or swap its backgrounds, music, tips and news",
         "changedFiles": [
-            "+web/dist/assets/index-C1TokcZz.js",
-            "+web/dist/assets/index-DFGEtwrA.css",
-            "+web/dist/media/README.txt",
+            "+web/dist/assets/index-BMUPDkIy.css",
+            "+web/dist/assets/index-Cyj8Jkwm.js",
             "~fxmanifest.lua",
             "~web/dist/config.js",
             "~web/dist/index.html",
-            "-web/dist/assets/index-Izhfo7O9.js",
-            "-web/dist/assets/index-rOskrc45.css"
+            "-web/dist/assets/index-C1TokcZz.js",
+            "-web/dist/assets/index-DFGEtwrA.css"
         ]
     },
     "filo_manual": {
