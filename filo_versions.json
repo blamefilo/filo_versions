@@ -1,14 +1,18 @@
 {
     "filo_airbag": {
-        "version": "1.1.0",
-        "description": "- Add a deployed airbag keeping the car from starting until it's repaired (`Config.AirbagDisablesEngine`). The lock stays with the plate, so storing the car in a garage doesn't clear it\n- Add repairs unlocking the car once engine health is back to full (`Config.RepairedEngineHealth`), such as a big repair kit or an admin fix\n- Add the server exports `resetAirbag(vehicle)` and `isAirbagDeployed(vehicle)` for mechanic scripts\n- Add the admin command `/fixairbag`\n- Change crashes that deploy the airbag to skip the timed engine stall",
+        "version": "2.0.0",
+        "description": "- **Breaking:** Replace `Config.AirbagModel` with `Config.AirbagModels` and add the new airbag settings: copy the airbag block from the new `shared/sh-config.lua` into your config\n- Add a passenger airbag model: a bigger, deeper pillow that comes out of the dash\n- Add deflating: the bags stay full for a moment, then vent, sag and are swapped for crumpled deflated models (`Config.AirbagDeflate`, `Config.AirbagDeflateDelay`, `Config.AirbagDeflateMs`)\n- Add a puff of airbag powder when the bags burst and when they vent (`Config.AirbagPowder`)\n- Rework the airbag models: a stitched seam, fabric bunching at the edge, a puckered back and vent holes\n- Rework the deploy animation: the bag punches out, wobbles and settles before it attaches\n- Fix the bags pointing sideways while they inflate",
         "paid": true,
         "changedFiles": [
-            "~CHANGELOG.md",
+            "+stream/crash_airbag_deflated.ydr",
+            "+stream/crash_airbag_passenger_deflated.ydr",
+            "+stream/crash_airbag_passenger.ydr",
             "~client/cl-main.lua",
             "~fxmanifest.lua",
-            "~server/sv-main.lua",
-            "~shared/sh-config.lua"
+            "~shared/sh-config.lua",
+            "~stream/crash_airbag.ydr",
+            "~stream/crash_airbag.ytyp",
+            "-source/crash_airbag_fabric.dds"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
