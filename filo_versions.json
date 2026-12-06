@@ -646,12 +646,15 @@
         "version": "1.0.0"
     },
     "filo_wheelchains": {
-        "version": "1.1.0",
-        "description": "- Change grip for unchained wheels on mud and snow to come from `filo_vehiclephysics` when it is running, so the two no longer cut grip twice",
+        "version": "1.2.0",
+        "description": "- Add `Config.WearSpeed`: chain wear now scales with speed, so fast driving wears chains out quicker\n- Add `Config.SnapSpeed`: above this speed every chain snaps off, without bursting the tyres\n- Add `Config.Sparks.materials` and `Config.Sparks.maxRain`: sparks only fly on paved ground and stop in the rain\n- Fix sparks flying on gravel, rock, grass and other surfaces that aren't asphalt",
         "paid": true,
         "changedFiles": [
             "~client/cl-grip.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~locales/en.json",
+            "~server/sv-main.lua",
+            "~shared/sh-config.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     }
