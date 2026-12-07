@@ -149,6 +149,30 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_customers": {
+        "version": "1.0.0",
+        "description": "- Add NPC customers for any store: fast food, cafe and bar use the counter flow, while convenience, liquor, pharmacy, hardware and clothing stores use a shop flow where customers browse shelves and wait at the register for **Ring up**\n- Add a location manager (`/customercreator`) with live status, today's and 7-day takings, test spawns, duplicating, reverting and exporting locations as `Config.Locations` entries\n- Add walk path editing: move, insert, reorder and delete nodes, drop one at your position, record a path by walking it, snap to ground, separate exit paths and a wall check that marks blocked segments\n- Add ox_doorlock support: link a location's doors, and while any is locked no customers spawn and customers inside leave\n- Add optional stock stashes (`Config.Stock`): customers only order what is in stock and leave when it is empty\n- Add `Config.StaffBoost` so more staff on shift bring more customers, `Config.NotifyStaff` alerts when a customer reaches the counter, and map blips per location\n- Add `/storeprices` for business bosses to set their own menu prices within the limits set per item",
+        "changedFiles": [
+            "+server/stats.lua",
+            "+server/stock.lua",
+            "+shared/stores.lua",
+            "+web/dist/assets/BarlowSemiCondensed-Bold-DLnY5Gfv.ttf",
+            "+web/dist/assets/index-D565XYPd.js",
+            "+web/dist/assets/index-kkZ6NSHl.css",
+            "~client/creator.lua",
+            "~client/dialogue.lua",
+            "~client/main.lua",
+            "~client/prices.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/locations.lua",
+            "~server/main.lua",
+            "~server/prices.lua",
+            "~shared/dialogue.lua",
+            "~web/dist/index.html",
+            "-web/ (10 files)"
+        ]
+    },
     "filo_discordgate": {
         "version": "1.0.1",
         "description": "- Change screen titles to uppercase in Barlow Semi Condensed Bold (upright), for example `FOB PROGRAMMER` and `LAST STAND`. Buttons, tabs and labels stay in sentence case",
