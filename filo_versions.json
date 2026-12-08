@@ -642,18 +642,13 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_vehiclekeys": {
-        "version": "4.0.2",
-        "description": "- Fix engines left running turning off when another player's game takes over the parked car\n- Fix leaving one car straight for another (teleport, garage swap) skipping engine-on, auto-lock and hiding the prompts\n- Fix holding the ignition key starting the engine when `Config.HoldingIgnitionWillToggleEngine` is off\n- Fix the in-vehicle prompts sometimes disappearing after inserting the key while still holding it\n- Fix the target \"Unlock Vehicle\" option showing on every locked car; lock and unlock now need the key, police bypass or job keys\n- Fix `/givekey` reporting a missing vehicle when the inventory refused the key\n- Fix tool durability and a locksmith callback erroring on missing input",
+        "version": "4.0.3",
+        "description": "- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`), so the Cfx escrow accepts them: paste what's inside the braces\n- Update bundled filo_prompts to 1.2.0",
         "paid": true,
         "changedFiles": [
-            "~bridge/inventory/server.lua",
-            "~bridge/target/client.lua",
-            "~client/cl-main.lua",
-            "~client/cl-utils.lua",
-            "~fxmanifest.lua",
-            "~server/classes/vehicles.lua",
-            "~server/sv-commands.lua",
-            "~server/sv-locksmith.lua"
+            "~!INSTALLATION/2_items/ox_inventory/items.lua",
+            "~!INSTALLATION/2_items/qb-core/items.lua",
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
