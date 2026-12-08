@@ -660,13 +660,15 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_weather": {
-        "version": "1.2.0",
-        "description": "- Add `Config.SnowTexture` to replace the falling snowflakes with your own sprite sheet, shipped with Christmas tree and snowflake shapes",
+        "version": "1.3.0",
+        "description": "- Add cloud styles per weather and region (`Config.Sky`), blended with the weather\n- Add skybox texture swaps such as the moon or stars (`Config.SkyTextures`)\n- Add `Config.SnowMix`: snow weathers keep a share of clear weather mixed in, so the fog and glare drop while the snow stays",
         "changedFiles": [
-            "+client/cl-snowtexture.lua",
-            "+textures/snowflakes.png",
+            "+client/cl-sky.lua",
+            "+client/cl-textures.lua",
+            "~client/cl-weather.lua",
             "~fxmanifest.lua",
-            "~shared/sh-config.lua"
+            "~shared/sh-config.lua",
+            "-client/cl-snowtexture.lua"
         ]
     },
     "filo_weed": {
