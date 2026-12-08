@@ -299,15 +299,12 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_joblib": {
-        "version": "1.2.0",
-        "description": "- Change carry, escort and request prompts to use `filo_prompts` when it runs (ox_lib otherwise)\n- Update the rope, gag, head bag and ankle tracker props",
+        "version": "1.2.1",
+        "description": "- Fix the ox_inventory and qb-core item snippets not being valid Lua, which stopped the Cfx escrow from accepting the package: paste what's inside `return { ... }`",
         "changedFiles": [
-            "~client/interactions.lua",
-            "~fxmanifest.lua",
-            "~stream/filo_ankle_tracker.ydr",
-            "~stream/filo_joblib_props.ytyp",
-            "~stream/filo_prop_gag.ydr",
-            "~stream/filo_prop_headbag.ydr"
+            "~!INSTALLATION/2_items/ox_inventory/items.lua",
+            "~!INSTALLATION/2_items/qb-core/items.lua",
+            "~fxmanifest.lua"
         ]
     },
     "filo_keybinds": {
