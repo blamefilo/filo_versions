@@ -462,14 +462,16 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_radio": {
-        "version": "1.1.1",
-        "description": "- Change the shoulder mic animation to never spawn the handheld radio prop or play the hold-up animation\n- Change the radio UI to load faster and drop the blurred backdrop\n- Fix players being able to open the radio or talk on it while dead, downed or unconscious",
+        "version": "1.1.2",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
         "changedFiles": [
-            "+web/dist/assets/index-CsnxnPD4.js",
-            "+web/dist/assets/index-Cuuu2yGE.css",
-            "+web/dist/index.html",
-            "~client/main.lua",
-            "~fxmanifest.lua"
+            "+!INSTALLATION/2_items/ox_inventory/items.lua",
+            "+!INSTALLATION/2_items/qb-core/items.lua",
+            "+!INSTALLATION/3_images/radio.png",
+            "+!INSTALLATION/README.md",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "-install/ox_inventory.lua"
         ]
     },
     "filo_radiostation": {
