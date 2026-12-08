@@ -306,6 +306,23 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_jail": {
+        "version": "1.1.0",
+        "description": "- Add holding cells for police station cells: police target a player standing in one and pick \"Jail here\" to serve the time there instead of the prison\n- Add a Holding cells card to `/jailcreator` (Police station section) to place each cell, its release point, radius and allowed jobs (e.g. `police:2, sheriff`, empty for every police job)\n- Add a holding cell tag to the `/inmates` list\n- Change holding cell inmates to be let out at the cell's own release point, keep their own clothes, skip the mugshot cutscene and get put back in the cell instead of counting as a breakout; solitary is not available for them",
+        "paid": true,
+        "changedFiles": [
+            "+web/dist/assets/index-DCDrrDg3.js",
+            "~client/jail.lua",
+            "~client/jailcreator.lua",
+            "~fxmanifest.lua",
+            "~locales/en.json",
+            "~server/inmates.lua",
+            "~server/jail.lua",
+            "~web/dist/index.html",
+            "-web/dist/assets/index-D2KcmgG_.js"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_joblib": {
         "version": "1.2.1",
         "description": "- Fix the ox_inventory and qb-core item snippets not being valid Lua, which stopped the Cfx escrow from accepting the package: paste what's inside `return { ... }`",
