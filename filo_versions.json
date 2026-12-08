@@ -364,17 +364,16 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_muffler": {
-        "version": "1.2.0",
-        "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed\n- Fix job and grade checks for the muffler target option",
+        "version": "1.2.1",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
         "changedFiles": [
-            "+bridge/core/client.lua",
-            "+bridge/core/server.lua",
-            "+bridge/core/shared.lua",
-            "~client/cl-main.lua",
+            "+!INSTALLATION/2_items/ox_inventory/items.lua",
+            "+!INSTALLATION/2_items/qb-core/items.lua",
+            "+!INSTALLATION/3_images/muffler_kit.png",
+            "+!INSTALLATION/README.md",
             "~fxmanifest.lua",
-            "~shared/sh-init.lua"
-        ],
-        "download": "https://github.com/filo-studios/filo_muffler/releases/tag/v1.2.0"
+            "-_INSTALL/muffler_kit.png"
+        ]
     },
     "filo_multicharacter": {
         "version": "1.0.2",
