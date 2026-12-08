@@ -72,14 +72,14 @@
         "paid": true
     },
     "filo_casino": {
-        "version": "0.2.0",
-        "description": "- Add podium vehicle rotation: `Config.Games.wheel.Vehicle.Rotation` changes the podium car (and the wheel prize) daily or weekly from a list of vehicles\n- Add VIP spins: players with the Casino VIP role (`filo_vipzones` casino zones) get an extra free Lucky Wheel spin each day, set with `Config.Games.wheel.Vip`\n- Change the Lucky Wheel default name and slice colours to the neutral look\n- Change the `SaveOwnership` hook to receive the won vehicle's spawn name",
+        "version": "0.2.1",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
         "changedFiles": [
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~games/wheel/client.lua",
-            "~games/wheel/server.lua",
-            "~server/sv-version.lua"
+            "+!INSTALLATION/2_items/ox_inventory/items.lua",
+            "+!INSTALLATION/2_items/qb-core/items.lua",
+            "+!INSTALLATION/3_images/casino_chips.png",
+            "+!INSTALLATION/README.md",
+            "~fxmanifest.lua"
         ]
     },
     "filo_chat": {
