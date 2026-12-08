@@ -101,21 +101,28 @@
         ]
     },
     "filo_clamp": {
-        "version": "1.0.2",
-        "description": "- Change the wheel clamp model to a lighter re-export\n- Fix the ox_inventory item snippet pointing `wheelclamp` at `filo_police.wheelclamp` instead of `filo_clamp.wheelclamp`",
+        "version": "1.1.0",
+        "description": "- Add three more clamp types, each its own item: `denverboot`, `tyreclaw` and the windscreen `barnacle` (`Config.clamps`)\n- Add `lockWheel`: a clamped wheel locks and drags so the car pulls to that side, or `false` to stop the car outright\n- Add filo_police 3.0.0 support: `Config.addons.clamp` there switches filo_clamp on or off, and every filo_police department may fit clamps\n- Change `item` / `model` in the config to the `clamps` list; clamps fitted before the update keep working\n- Change filo_clamp to stay on next to filo_police instead of turning itself off\n- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`): paste what's inside the braces",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/2_items/ox_inventory/items.lua",
-            "+!INSTALLATION/2_items/qb-core/items.lua",
-            "+!INSTALLATION/3_images/wheelclamp.png",
-            "+!INSTALLATION/README.md",
+            "+!INSTALLATION/3_images/barnacle.png",
+            "+!INSTALLATION/3_images/denverboot.png",
+            "+!INSTALLATION/3_images/tyreclaw.png",
+            "+shared/police.lua",
+            "+stream/filo_prop_barnacle.ydr",
+            "+stream/filo_prop_clamp_claw.ydr",
+            "+stream/filo_prop_clamp_denver.ydr",
+            "~!INSTALLATION/2_items/ox_inventory/items.lua",
+            "~!INSTALLATION/2_items/qb-core/items.lua",
+            "~!INSTALLATION/README.md",
             "~client/clamp.lua",
+            "~config.lua",
             "~fxmanifest.lua",
+            "~locales/en.json",
             "~server/clamp.lua",
+            "~shared/main.lua",
             "~stream/filo_clamp_props.ytyp",
-            "~stream/filo_prop_clamp.ydr",
-            "-stream_enhanced/filo_clamp_props.ytyp",
-            "-stream_enhanced/filo_prop_clamp.ydr"
+            "~stream/filo_prop_clamp.ydr"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
