@@ -202,20 +202,12 @@
         ]
     },
     "filo_drugscreator": {
-        "version": "1.2.0",
-        "description": "- Add `Min. police on duty` to harvest fields, processing zones and labs: harvesting, processing and entering the lab are refused until that many police are on duty (0 = no requirement)\n- Add `Jobs counted as police` to Settings (`policeJobs` in `Config.DefaultSettings`, default `police`). On Qbox and QBCore only on-duty players count; on ESX the job is enough",
+        "version": "1.2.1",
+        "description": "- Change the default `logo` to the Filo Scripts logo",
         "paid": true,
         "changedFiles": [
-            "+web/dist/assets/index-B45Zs09V.js",
-            "~bridge/sv_bridge.lua",
             "~config.lua",
-            "~fxmanifest.lua",
-            "~server/sv_actions.lua",
-            "~server/sv_normalize.lua",
-            "~web/dist/index.html",
-            "~web/src/lib/schemas.js",
-            "~web/src/main.js",
-            "-web/dist/assets/index-74VFraiy.js"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
