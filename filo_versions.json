@@ -564,6 +564,16 @@
     "filo_stress": {
         "version": "1.0.0"
     },
+    "filo_supplier": {
+        "version": "1.0.1",
+        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
+        "paid": true,
+        "changedFiles": [
+            "+!INSTALLATION/ (entire folder)",
+            "~fxmanifest.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_textui": {
         "version": "1.2.0",
         "paid": true,
