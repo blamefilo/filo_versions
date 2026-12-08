@@ -145,23 +145,17 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_cooking": {
-        "version": "1.2.0",
-        "description": "- Add in-world minigames: flip, stir, shake, pour, mix and turn are played on the food itself with the mouse under a close-up camera (`Config.WorldMinigames`, `false` keeps the old card)\n- Add a `season` minigame with a salt shaker prop and seasoning particles, pickable per recipe in the creator\n- Add a rotating arrow on the pot that shows where to stir\n- Add a liquid stream in the recipe colour while pouring\n- Add red and white wine glasses picked by the drink item name (`cookedByItem` on the bar station)\n- Change stirring to be faster and more forgiving\n- Fix two players being able to start cooking on the same slot at the same time\n- Fix flipped food floating above the grill",
+        "version": "1.3.0",
+        "description": "- Add console warnings on start for recipes and `Config.BurntItem` that use items missing from your inventory, and refuse to cook those recipes instead of taking the ingredients\n- Change the creator and minigame to the Filo liquid chrome look\n- Change item pictures to follow the `inventory:imagepath` convar, so CDN images show up",
         "paid": true,
         "changedFiles": [
-            "+bridge/client.lua",
-            "+bridge/server.lua",
-            "+client/worldgame.lua",
-            "+shared/bridge.lua",
-            "+stream/filo_cooking_props.ytyp",
-            "+stream/filo_prop_salt_shaker.ydr",
-            "+web/stir.html",
-            "~client/creator.lua",
-            "~client/main.lua",
-            "~config.lua",
+            "+web/fonts/BarlowSemiCondensed-Bold.ttf",
+            "+web/fonts/OFL.txt",
             "~fxmanifest.lua",
             "~server/main.lua",
-            "~server/sv-version.lua"
+            "~shared/bridge.lua",
+            "~web/creator.css",
+            "~web/minigame.css"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
