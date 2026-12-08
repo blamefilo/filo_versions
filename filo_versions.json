@@ -127,11 +127,17 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_consumables": {
-        "version": "3.0.1",
-        "description": "- Update bundled filo_prompts to 1.1.0",
+        "version": "3.1.0",
+        "description": "- Rework the creator's editor into one scrolling page: a section list on the left to jump around, and a live summary on the right with the item picture, use type, uses, weight and effects\n- Update bundled filo_prompts to 1.2.0",
         "paid": true,
         "changedFiles": [
-            "~fxmanifest.lua"
+            "+web/dist/assets/index-B_pqxcA1.js",
+            "+web/dist/assets/index-BUX2soP7.css",
+            "~fxmanifest.lua",
+            "~web/dist/index.html",
+            "-web/dist/assets/index-CxpDLe6Y.js",
+            "-web/dist/assets/index-D9dZCvKj.css",
+            "-web/src/lib/Chips.svelte"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
