@@ -426,12 +426,11 @@
         "version": "1.0.0"
     },
     "filo_prompts": {
-        "version": "1.1.0",
-        "description": "- Add `disabled = true` on a prompt: it shows dimmed and its key does nothing",
+        "version": "1.2.0",
+        "description": "- Add `showPrompt`, `hidePrompt` and `getVisiblePrompt` exports: one prompt shown until hidden, like `lib.showTextUI`, without managing ids",
         "changedFiles": [
             "~client/main.lua",
-            "~fxmanifest.lua",
-            "~web/index.html"
+            "~fxmanifest.lua"
         ]
     },
     "filo_radialmenu": {
