@@ -648,6 +648,18 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_vehiclephysics": {
+        "version": "1.1.0",
+        "description": "- Add bogging down: a wheel sunk past `bogDepth` can leave the vehicle stuck until another vehicle pushes or a winch pulls it out (`bogChance`, `freeKmh`)\n- Change wheels to dig in only while turning, with the body pulled down and tilted over sunk wheels (`rollKmh`, `bodyPull`)\n- Change mud to bog vehicles down instead of sliding like ice (`slide` is off for mud by default)\n- Change dents to sync and come back more reliably\n- Fix crashes being missed when the hit and the speed drop landed on different frames (`contactWindow`)",
+        "changedFiles": [
+            "~client/cl-crash.lua",
+            "~client/cl-deform.lua",
+            "~client/cl-offroad.lua",
+            "~fxmanifest.lua",
+            "~server/sv-deform.lua",
+            "~shared/sh-config.lua"
+        ]
+    },
     "filo_vipzones": {
         "version": "2.0.0",
         "description": "- **Breaking:** `keyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the creator falls back to ox_lib text UI",
