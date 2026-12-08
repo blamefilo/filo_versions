@@ -538,15 +538,12 @@
         "description": "- Add qb-target support\n- Add translatable labels under `locales/`\n- Change slashing to be checked by the server (distance and held weapon)\n- Fix only the last slashed tire syncing to players who join later or drive up to the vehicle\n- Fix players getting stuck in place while turning towards the tire\n- Fix players staying marked as busy if the slash was interrupted"
     },
     "filo_smoke": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** `filo_prompts` replaces `sleepless_prompts` as a dependency. Install it and start it before this resource\n- Add an `!INSTALLATION` folder with items for ox_inventory and qb-core, item images and setup steps\n- Fix the smoking and offer prompts not showing",
+        "version": "2.0.1",
+        "description": "- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`), so the Cfx escrow accepts them: paste what's inside the braces",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/2_items/ox_inventory/items.lua",
-            "+!INSTALLATION/2_items/qb-core/items.lua",
-            "+!INSTALLATION/3_images/cigarette.png",
-            "+!INSTALLATION/README.md",
-            "~client/cl_prompt.lua",
+            "~!INSTALLATION/2_items/ox_inventory/items.lua",
+            "~!INSTALLATION/2_items/qb-core/items.lua",
             "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
