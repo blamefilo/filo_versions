@@ -160,21 +160,30 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_customers": {
-        "version": "1.1.0",
-        "description": "- Add QBCore and ESX support next to Qbox, picked automatically or forced with `Config.Framework`\n- Add qb-inventory, qs-inventory, ps-inventory and default ESX inventory support next to ox_inventory, picked automatically or forced with `Config.Inventory`\n- Add qb-target support next to ox_target, picked automatically or forced with `Config.Target`\n- Change location stock to work with ox_inventory and qb-inventory; with other inventories stock stays off with a console warning and orders come from the employee's inventory\n- Remove the hard dependencies on qbx_core, ox_inventory and ox_target",
+        "version": "3.0.0",
+        "description": "- **Breaking:** Add `filo_dialog` as a dependency (it ships in this download): `ensure filo_dialog` before filo_customers\n- **Breaking:** Remove `Config.TTS`: voices are set up in `filo_dialog/server/config.lua`, and `Config.Dialogue.tts` / `ttsStaff` switch them on or off\n- Add ox_core, ND_Core and standalone (no framework) support\n- Add `/customerprop` (admin) to line up a customer's bag, drink or food prop in your own hand with object_gizmo\n- Add `Config.ImagePath` for item pictures in the location manager, following the `inventory:imagepath` convar by default\n- Add key prompts while placing points, seats and walk routes, through filo_prompts when it runs (`Config.KeyGuide`)\n- Change seat placement to a see-through customer that sits in the seat and follows the gizmo\n- Change customers to walk their routes without stopping at every node, and the default `Config.WalkMode` to `straight`",
         "paid": true,
         "changedFiles": [
-            "+bridge/framework.lua",
-            "+bridge/inventory.lua",
-            "+bridge/target.lua",
+            "+client/controlprompts.lua",
+            "+client/propedit.lua",
+            "+web/dist/assets/index-CkvCdNh_.css",
+            "+web/dist/assets/index-D7_EKJE2.js",
+            "~bridge/framework.lua",
             "~client/creator.lua",
+            "~client/dialogue.lua",
+            "~client/gizmo.lua",
             "~client/main.lua",
+            "~client/seats.lua",
             "~config.lua",
             "~fxmanifest.lua",
-            "~server/locations.lua",
             "~server/main.lua",
             "~server/prices.lua",
-            "~server/stock.lua"
+            "~server/stock.lua",
+            "~web/dist/index.html",
+            "-web/dist/assets/index-D565XYPd.js",
+            "-web/dist/assets/index-kkZ6NSHl.css",
+            "-web/src/talk.css",
+            "-web/src/talk.js"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
