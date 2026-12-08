@@ -402,6 +402,16 @@
         ],
         "download": "https://github.com/filo-studios/filo_namecheck/releases/tag/v1.1.0"
     },
+    "filo_outfitbag": {
+        "version": "1.0.1",
+        "description": "- Change the default bag prop to `ba_prop_battle_bag_01b`",
+        "changedFiles": [
+            "+install/outfitbag.png",
+            "~fxmanifest.lua",
+            "~install/ox_inventory_item.lua",
+            "~shared/sh-config.lua"
+        ]
+    },
     "filo_paychecks": {
         "version": "1.1.0",
         "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
