@@ -580,9 +580,15 @@
         "version": "1.0.0"
     },
     "filo_slashtire": {
-        "version": "1.1.0",
+        "version": "1.2.0",
+        "description": "- Add an open target bridge: set `TARGET` to force ox_target or qb-target, or add your own target resource\n- Change the slash option to one option for the four wheels, on ox_target and qb-target alike",
         "paid": true,
-        "description": "- Add qb-target support\n- Add translatable labels under `locales/`\n- Change slashing to be checked by the server (distance and held weapon)\n- Fix only the last slashed tire syncing to players who join later or drive up to the vehicle\n- Fix players getting stuck in place while turning towards the tire\n- Fix players staying marked as busy if the slash was interrupted"
+        "changedFiles": [
+            "+bridge/target.lua",
+            "~client/cl-main.lua",
+            "~fxmanifest.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_smoke": {
         "version": "2.0.1",
