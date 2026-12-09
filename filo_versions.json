@@ -196,12 +196,17 @@
         ]
     },
     "filo_drugscreator": {
-        "version": "1.2.1",
-        "description": "- Change the default `logo` to the Filo Scripts logo",
+        "version": "1.3.0",
+        "description": "- Add qb-inventory (and ps-/lj-inventory), ESX inventory and qb-target support: plants, labs, processing, tables and the creator's item picker now work without ox_inventory and ox_target\n- Move every inventory and target call into the open bridge folder: set `INVENTORY` or `TARGET` there to force one, or add your own\n- Remove `ox_inventory` and `ox_target` as hard dependencies",
         "paid": true,
         "changedFiles": [
-            "~config.lua",
-            "~fxmanifest.lua"
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "~client/ (6 files)",
+            "~fxmanifest.lua",
+            "~server/sv_actions.lua",
+            "~server/sv_items.lua",
+            "~server/sv_world.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
