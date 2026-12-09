@@ -289,16 +289,11 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_jack": {
-        "version": "3.0.1",
-        "description": "- Change the client to run one loop instead of three, so it costs less when no jack is out\n- Change entering a jacked vehicle to be blocked through `baseevents` when it runs, with the old check as a fallback\n- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`), so the Cfx escrow accepts them: paste what's inside the braces",
+        "version": "3.0.2",
+        "description": "- Fix the framework, inventory and target bridge being escrowed: it's open again, so you can switch to or add your own inventory and target",
         "paid": true,
         "changedFiles": [
-            "~!INSTALLATION/2_items/ox_inventory/items.lua",
-            "~!INSTALLATION/2_items/qb-core/items.lua",
-            "~client/cl-physics.lua",
-            "~client/cl-props.lua",
-            "~fxmanifest.lua",
-            "~server/sv-main.lua"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
