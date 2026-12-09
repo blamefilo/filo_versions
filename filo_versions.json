@@ -542,23 +542,13 @@
         "version": "1.0.0"
     },
     "filo_rewards": {
-        "version": "1.4.0",
-        "description": "- Add daily passes: a **Passes** tab with a calendar where players claim one reward a day (cash, coins, items or a vehicle). Set them up in `Config.DailyPasses`, as many as you like\n- Add the Tebex command `filo_rewards_dailypass {id} {transaction} <pass id> {purchaseQuantity}`. A pass bought while one is running starts the day after it ends\n- Add `/givedailypass [id] [pass]` for admins\n- Add a login reminder when today's pass reward is waiting",
+        "version": "1.5.0",
+        "description": "- Add qb-inventory (and ps-/lj-inventory) and ESX inventory support for shop items and level rewards, with item pictures from the inventory in use\n- Move item giving into the open bridge folder: set `INVENTORY` there to force an inventory, or add your own\n- Remove `ox_inventory` as a hard dependency",
         "paid": true,
         "changedFiles": [
-            "+server/dailypass.lua",
-            "+web/dist/assets/index-BaJ5V8MQ.css",
-            "+web/dist/assets/index-C59O2AD9.js",
-            "~client/main.lua",
+            "+bridge/inventory.lua",
             "~fxmanifest.lua",
-            "~server/core.lua",
-            "~server/main.lua",
-            "~server/shop.lua",
-            "~shared/config.lua",
-            "~sql/install.sql",
-            "~web/dist/index.html",
-            "-web/dist/assets/index-BTWh5qzJ.css",
-            "-web/dist/assets/index-Dhe9MWTK.js"
+            "~server/shop.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
