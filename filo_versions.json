@@ -106,28 +106,17 @@
         ]
     },
     "filo_clamp": {
-        "version": "1.1.0",
-        "description": "- Add three more clamp types, each its own item: `denverboot`, `tyreclaw` and the windscreen `barnacle` (`Config.clamps`)\n- Add `lockWheel`: a clamped wheel locks and drags so the car pulls to that side, or `false` to stop the car outright\n- Add filo_police 3.0.0 support: `Config.addons.clamp` there switches filo_clamp on or off, and every filo_police department may fit clamps\n- Change `item` / `model` in the config to the `clamps` list; clamps fitted before the update keep working\n- Change filo_clamp to stay on next to filo_police instead of turning itself off\n- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`): paste what's inside the braces",
+        "version": "1.2.0",
+        "description": "- Add qb-inventory (and ps-/lj-inventory), ESX inventory and qb-target support, with item use for every clamp item\n- Move every inventory and target call into the open bridge folder: set `INVENTORY` or `TARGET` there to force one, or add your own\n- Remove `ox_inventory` and `ox_target` as hard dependencies",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/3_images/barnacle.png",
-            "+!INSTALLATION/3_images/denverboot.png",
-            "+!INSTALLATION/3_images/tyreclaw.png",
-            "+shared/police.lua",
-            "+stream/filo_prop_barnacle.ydr",
-            "+stream/filo_prop_clamp_claw.ydr",
-            "+stream/filo_prop_clamp_denver.ydr",
-            "~!INSTALLATION/2_items/ox_inventory/items.lua",
-            "~!INSTALLATION/2_items/qb-core/items.lua",
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
             "~!INSTALLATION/README.md",
             "~client/clamp.lua",
-            "~config.lua",
+            "~client/service.lua",
             "~fxmanifest.lua",
-            "~locales/en.json",
-            "~server/clamp.lua",
-            "~shared/main.lua",
-            "~stream/filo_clamp_props.ytyp",
-            "~stream/filo_prop_clamp.ydr"
+            "~server/clamp.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
