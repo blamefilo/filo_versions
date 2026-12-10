@@ -11,17 +11,11 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_ambulance": {
-        "version": "1.9.0",
-        "description": "- Add hospital stashes, medical bag storage and tool wear with qb-inventory (and ps-/lj-inventory), not only ox_inventory; pharmacies keep their menu there\n- Add an open inventory bridge in the compatibility folder: edit it to force an inventory or add your own; `Config.inventory = 'framework'` still turns this off\n- Update bundled filo_joblib to 1.3.0",
+        "version": "1.9.1",
+        "description": "- Update bundled filo_joblib to 1.3.1",
         "paid": true,
         "changedFiles": [
-            "+modules/compatibility/inventory/inventory.lua",
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~modules/hospitals/server.lua",
-            "~modules/job/client/medical_bag.lua",
-            "~modules/job/client/stashes.lua",
-            "~server.lua"
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
