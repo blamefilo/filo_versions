@@ -446,12 +446,18 @@
         "version": "1.0.0"
     },
     "filo_plushies": {
-        "version": "3.0.2",
-        "description": "- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`), so the Cfx escrow accepts them: paste what's inside the braces\n- Update bundled filo_prompts to 1.2.0",
+        "version": "3.1.0",
+        "description": "- Add support for qb-inventory, ps-inventory, lj-inventory and the ESX inventory next to ox_inventory: plushie items are made usable automatically on qb-core, qbx and ESX\n- Add editable framework and inventory bridges, so you can add other frameworks and inventories yourself\n- Add ESX items to the install files",
         "paid": true,
         "changedFiles": [
-            "~!INSTALLATION/2_items/ox_inventory/items.lua",
-            "~!INSTALLATION/2_items/qb-core/items.lua",
+            "+!INSTALLATION/2_items/esx/items.sql",
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+server/sv_main.lua",
+            "~!INSTALLATION/README.md",
+            "~client/cl_carry.lua",
+            "~client/cl_main.lua",
+            "~config.lua",
             "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
