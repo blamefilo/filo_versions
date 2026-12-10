@@ -11,11 +11,14 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_ambulance": {
-        "version": "1.9.2",
-        "description": "- Fix players outside the prison carrying or escorting a jailed inmate out through the fence: only `Config.interactions.jobs` can move inmates who have not broken out\n- Update bundled filo_joblib to 1.3.2",
+        "version": "1.9.3",
+        "description": "- Fix players loading in with injuries (limp, bleeding) they never got that session: injuries now reset when a character loads, and a relog no longer keeps the previous character's recovery limp\n- Fix gunshot wounds from Mk II, DLC and add-on guns showing no cause to medics and never bleeding: weapons missing from the weapon list now get their cause from their weapon type\n- Fix a punch or fall hiding a later gunshot or stab wound on the same body part",
         "paid": true,
         "changedFiles": [
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~modules/death/client.lua",
+            "~modules/injuries/client.lua",
+            "~modules/recovery/server.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
