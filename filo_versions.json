@@ -1,18 +1,12 @@
 {
     "filo_airbag": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** Replace `Config.AirbagModel` with `Config.AirbagModels` and add the new airbag settings: copy the airbag block from the new `shared/sh-config.lua` into your config\n- Add a passenger airbag model: a bigger, deeper pillow that comes out of the dash\n- Add deflating: the bags stay full for a moment, then vent, sag and are swapped for crumpled deflated models (`Config.AirbagDeflate`, `Config.AirbagDeflateDelay`, `Config.AirbagDeflateMs`)\n- Add a puff of airbag powder when the bags burst and when they vent (`Config.AirbagPowder`)\n- Rework the airbag models: a stitched seam, fabric bunching at the edge, a puckered back and vent holes\n- Rework the deploy animation: the bag punches out, wobbles and settles before it attaches\n- Fix the bags pointing sideways while they inflate",
+        "version": "2.1.0",
+        "description": "- Add `Config.IgnoreClasses` and `Config.IgnoreModels`: vehicles on either list get no airbag, stall, engine damage, injury or engine lock",
         "paid": true,
         "changedFiles": [
-            "+stream/crash_airbag_deflated.ydr",
-            "+stream/crash_airbag_passenger_deflated.ydr",
-            "+stream/crash_airbag_passenger.ydr",
             "~client/cl-main.lua",
             "~fxmanifest.lua",
-            "~shared/sh-config.lua",
-            "~stream/crash_airbag.ydr",
-            "~stream/crash_airbag.ytyp",
-            "-source/crash_airbag_fabric.dds"
+            "~shared/sh-config.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
