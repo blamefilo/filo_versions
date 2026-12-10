@@ -44,6 +44,20 @@
         ],
         "download": "https://github.com/filo-studios/filo_blips/releases/tag/v1.1.0"
     },
+    "filo_bodycam": {
+        "version": "1.0.1",
+        "description": "- Change recordings and their audio to be stored compressed in the database, about 6 times smaller; existing recordings are compressed once when the resource starts\n- Fix the bodycam prop using 21 MiB of streaming memory (now about 1.4 MiB)",
+        "paid": true,
+        "changedFiles": [
+            "+server/compress.js",
+            "~fxmanifest.lua",
+            "~server/recorder.lua",
+            "~stream/filo_bodycam_props.ytyp",
+            "~stream/filo_prop_bodycam_led.ydr",
+            "~stream/filo_prop_bodycam.ydr"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_bolt": {
         "version": "1.3.1",
         "description": "- Remove the FiveM Enhanced (gen9) prop copies from the package; only the standard `stream` props ship",
