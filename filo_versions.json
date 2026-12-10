@@ -438,16 +438,12 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_police": {
-        "version": "1.1.0",
-        "description": "- Add qb-inventory (and ps-/lj-inventory), ESX inventory and qb-target support: lockers, evidence, armories, licences, tests, radar guns and every target option now work without ox_inventory and ox_target\n- Add item use for `breathalyzer`, `drugtest` and the radar guns with inventories other than ox_inventory\n- Move every inventory and target call into the open bridge folder: set `INVENTORY` or `TARGET` there to force one, or add your own\n- Remove `ox_inventory` and `ox_target` as hard dependencies\n- Update bundled filo_joblib to 1.3.0",
+        "version": "1.1.1",
+        "description": "- Update bundled filo_joblib to 1.3.1",
         "paid": true,
         "changedFiles": [
-            "+bridge/inventory.lua",
-            "+bridge/target.lua",
-            "~!INSTALLATION/README.md",
-            "~client/ (10 files)",
             "~fxmanifest.lua",
-            "~server/ (7 files)"
+            "~INSTALL.md"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
