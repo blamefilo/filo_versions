@@ -11,8 +11,8 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_ambulance": {
-        "version": "1.9.1",
-        "description": "- Update bundled filo_joblib to 1.3.1",
+        "version": "1.9.2",
+        "description": "- Fix players outside the prison carrying or escorting a jailed inmate out through the fence: only `Config.interactions.jobs` can move inmates who have not broken out\n- Update bundled filo_joblib to 1.3.2",
         "paid": true,
         "changedFiles": [
             "~fxmanifest.lua"
