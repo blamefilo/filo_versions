@@ -141,17 +141,18 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_cooking": {
-        "version": "1.3.0",
-        "description": "- Add console warnings on start for recipes and `Config.BurntItem` that use items missing from your inventory, and refuse to cook those recipes instead of taking the ingredients\n- Change the creator and minigame to the Filo liquid chrome look\n- Change item pictures to follow the `inventory:imagepath` convar, so CDN images show up",
+        "version": "2.0.0",
+        "description": "- **Breaking:** Remove the lunar_jobscreator import: the creator's **Import** tab, `Config.LunarImport` and `/cookimportlunar` are gone. An old `Config.LunarImport` block is ignored and can be deleted. Stations already imported stay as they are\n- Remove the `seed_lunar_*.sql` files\n- Change the README to plainer wording",
         "paid": true,
         "changedFiles": [
-            "+web/fonts/BarlowSemiCondensed-Bold.ttf",
-            "+web/fonts/OFL.txt",
+            "~client/creator.lua",
+            "~config.lua",
             "~fxmanifest.lua",
             "~server/main.lua",
-            "~shared/bridge.lua",
             "~web/creator.css",
-            "~web/minigame.css"
+            "~web/creator.js",
+            "-seed_lunar_drinks.sql",
+            "-seed_lunar_stations.sql"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
