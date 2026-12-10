@@ -317,11 +317,12 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_joblib": {
-        "version": "1.3.1",
-        "description": "- Fix hands up being raisable while dead or downed with death scripts other than filo_ambulance",
+        "version": "1.3.2",
+        "description": "- Fix players outside the prison carrying or escorting a jailed inmate out through the fence: only `Config.interactions.jobs` can move inmates who have not broken out",
         "changedFiles": [
-            "~client/handsup.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~locales/en.json",
+            "~server/interactions.lua"
         ]
     },
     "filo_keybinds": {
