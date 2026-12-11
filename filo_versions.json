@@ -617,6 +617,20 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_switch": {
+        "version": "1.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework (Qbox, QBCore or ESX), notifications and progress bar\n- Change the base pistol and the AP pistol to wear separately: the pistol keeps its durability while the switch is fitted, and the switch item keeps the AP pistol's durability when you take it off",
+        "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/ui.lua",
+            "~client/main.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~INSTALLATION.md",
+            "~server/main.lua"
+        ]
+    },
     "filo_textui": {
         "version": "1.2.0",
         "paid": true,
