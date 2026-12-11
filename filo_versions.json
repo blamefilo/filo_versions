@@ -79,14 +79,15 @@
         "paid": true
     },
     "filo_casino": {
-        "version": "0.2.1",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
+        "version": "0.3.0",
+        "description": "- Add per-player VIP wheel spins: `Config.Games.wheel.Vip.ExtraSpins` can be a function of the player; the default gives filo_rewards VIP Silver 1 extra spin and VIP Gold 2 (1 for every casino VIP without filo_rewards)\n- Add ox_target / qb-target support and configurable notifications and text UI through `Config.Bridge`",
         "changedFiles": [
-            "+!INSTALLATION/2_items/ox_inventory/items.lua",
-            "+!INSTALLATION/2_items/qb-core/items.lua",
-            "+!INSTALLATION/3_images/casino_chips.png",
-            "+!INSTALLATION/README.md",
-            "~fxmanifest.lua"
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "~client/cl_interact.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~games/wheel/server.lua"
         ]
     },
     "filo_chat": {
