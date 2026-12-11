@@ -533,14 +533,20 @@
         "version": "1.0.0"
     },
     "filo_rewards": {
-        "version": "1.6.1",
-        "description": "- Fix premium track levels you own but haven't reached showing \"Locked\": they now show the season level they unlock at",
+        "version": "1.7.0",
+        "description": "- **Breaking:** Levels are now seasonal: a player's level is worked out from the XP earned this season, so existing players start this season at their season XP level instead of their lifetime level, and can claim the free level rewards again up to it\n- Add `Config.Season` (`id`, `ends`): changing `id` puts every player back to level 1 and makes the free and premium level rewards claimable again. Lifetime XP still counts for the all-time leaderboard\n- Add a season countdown under the level in the menu\n- Change premium rewards to unlock at the player's level, replacing the separate season level\n- Change the default level curve (`exponent` 0.75) so max level takes about one season at 4h a day\n- Change the default level and premium rewards to fit a payout every season: smaller free rewards and no free vehicle, and premium rewards every 5 levels up to 100\n- Change the starter pack to check the lifetime level, so returning players don't get it again each season\n- Remove `season` and `ends` from `Config.PremiumTrack` (still read there when `Config.Season` is missing)",
         "paid": true,
         "changedFiles": [
-            "+web/dist/assets/index-B95yLmtP.js",
+            "+web/dist/assets/index-CdboKQ9X.js",
             "~fxmanifest.lua",
+            "~server/core.lua",
+            "~server/levels.lua",
+            "~server/main.lua",
+            "~server/premium.lua",
+            "~server/shop.lua",
+            "~shared/config.lua",
             "~web/dist/index.html",
-            "-web/dist/assets/index-BkaV6PLw.js"
+            "-web/dist/assets/index-B95yLmtP.js"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
