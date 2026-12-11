@@ -533,26 +533,14 @@
         "version": "1.0.0"
     },
     "filo_rewards": {
-        "version": "1.6.0",
-        "description": "- Add a premium track: a second row of level rewards unlocked per season with `filo_rewards_premium {id} {transaction}`, earned with season XP that resets each season (`Config.PremiumTrack`); admins can grant it with `/givepremium`\n- Add VIP tiers: `filo_rewards_vip {id} {transaction} [tier]` with its own monthly cash, coins and XP boost per tier (`Config.Tebex.vip.tiers`)\n- Add a VIP XP boost on playtime and quest XP, and loyalty bonuses at 3, 6 and 12 VIP months in a row (`Config.Tebex.vip.streaks`)\n- Add a starter pack for new players, once per account: `filo_rewards_starter {id} {transaction}` (`Config.StarterPack`)\n- Add a rotating shop: items in `Config.ShopRotation.pool` only sell while featured, at a discount, and the featured set changes on a timer\n- Add `/coinsale` (bonus coins on Tebex coin packages) and `/xpevent` (server-wide XP multiplier) for admins\n- Add a monthly community goal: `filo_rewards_goal {transaction} {price} <tag>` on Tebex packages counts sales, and reaching `Config.CommunityGoal.target` starts an XP event\n- Add change tokens, a new shop item type: name change and appearance change, more in `Config.Tokens`\n- Add referrals: `/referral` shows a player's code, new players enter it with `/refer`, and both get coins when the new player reaches `Config.Referrals.level`\n- Add quest types `ride` (motorbikes and bicycles), `passenger`, `tattoo` and `surgeon`, and 18 new quests\n- Add `exports.filo_rewards:AddQuestProgress(source, type, amount)` for quests fed by other resources, and `exports.filo_rewards:GetVipTier(source)`\n- Change the inventory bridge to read `Config.Bridge.inventory` from the config when set",
+        "version": "1.6.1",
+        "description": "- Fix premium track levels you own but haven't reached showing \"Locked\": they now show the season level they unlock at",
         "paid": true,
         "changedFiles": [
-            "+server/events.lua",
-            "+server/premium.lua",
-            "+server/referrals.lua",
-            "+server/tokens.lua",
-            "+web/dist/assets/index-BkaV6PLw.js",
-            "+web/dist/assets/index-NPmGLsha.css",
-            "~bridge/inventory.lua",
-            "~bridge/server.lua",
-            "~client/main.lua",
+            "+web/dist/assets/index-B95yLmtP.js",
             "~fxmanifest.lua",
-            "~server/ (6 files)",
-            "~shared/config.lua",
-            "~sql/install.sql",
             "~web/dist/index.html",
-            "-web/dist/assets/index-BaJ5V8MQ.css",
-            "-web/dist/assets/index-C59O2AD9.js"
+            "-web/dist/assets/index-BkaV6PLw.js"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
