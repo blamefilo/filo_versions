@@ -758,16 +758,14 @@
         ]
     },
     "filo_wheelchains": {
-        "version": "1.3.0",
-        "description": "- Add qb-inventory (and ps-/lj-inventory), ESX inventory and qb-target support, with item use and chain wear kept on the item\n- Move every inventory and target call into the open bridge folder: set `INVENTORY` or `TARGET` there to force one, or add your own\n- Remove `ox_inventory` and `ox_target` as hard dependencies",
+        "version": "1.4.0",
+        "description": "- Add optional `Config.Bridge = { inventory = 'auto', target = 'auto' }` to force an inventory or target from the config\n- Fix the script running every frame in vehicles without chains: it now only does when snow or mud is changing their grip\n- Fix vehicles without chains having their top speed and handling reset, which could override speed limiters and tuning scripts",
         "paid": true,
         "changedFiles": [
-            "+bridge/inventory.lua",
-            "+bridge/target.lua",
-            "~!INSTALLATION/README.md",
-            "~client/cl-main.lua",
-            "~fxmanifest.lua",
-            "~server/sv-main.lua"
+            "~bridge/inventory.lua",
+            "~bridge/target.lua",
+            "~client/cl-grip.lua",
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     }
