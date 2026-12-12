@@ -1,7 +1,7 @@
 {
     "filo_airbag": {
-        "version": "2.1.0",
-        "description": "- Add `Config.IgnoreClasses` and `Config.IgnoreModels`: vehicles on either list get no airbag, stall, engine damage, injury or engine lock",
+        "version": "2.1.1",
+        "description": "- Change vehicles without airbags (motorcycles, bicycles, quads, boats, aircraft, trains and any class in `Config.NoAirbagClasses`) to be skipped completely: crashes in them no longer stall the engine, add engine damage or injure the driver\n- Fix high client usage while driving: most checks no longer run every frame",
         "paid": true,
         "changedFiles": [
             "~client/cl-main.lua",
