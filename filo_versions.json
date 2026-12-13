@@ -1,4 +1,24 @@
 {
+    "filo_admin": {
+        "version": "1.1.0",
+        "description": "- Add Discord posts for every new `/report`, sent to your own webhook\n- Add Discord staff commands (`!players`, `!kick`, `!warn`, `!ban`, `!unban`, `!revive`, `!heal`, `!kill`, `!freeze`, `!announce`, `!reviveall`, `!help`), with ranks taken from Discord roles in `Config.Discord`\n- Add `Config.Bridge` to choose the framework, inventory, notifications and text UI\n- Change giving and removing items to work with any supported inventory; opening inventories still needs `ox_inventory`\n- Change `qbx_core` to an optional dependency; the vehicle tools still need Qbox\n- Fix admins getting kicked by `ox_inventory` when opening evidence lockers or recently used backpacks from the stash list",
+        "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/ui.lua",
+            "+server/discord.lua",
+            "~client/main.lua",
+            "~client/spectate.lua",
+            "~client/tools.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/inventory.lua",
+            "~server/main.lua",
+            "~server/players.lua",
+            "~server/threads.lua",
+            "~server/vehicles.lua"
+        ]
+    },
     "filo_airbag": {
         "version": "2.1.1",
         "description": "- Change vehicles without airbags (motorcycles, bicycles, quads, boats, aircraft, trains and any class in `Config.NoAirbagClasses`) to be skipped completely: crashes in them no longer stall the engine, add engine damage or injure the driver\n- Fix high client usage while driving: most checks no longer run every frame",
