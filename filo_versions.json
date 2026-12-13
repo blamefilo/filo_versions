@@ -112,17 +112,15 @@
         ]
     },
     "filo_clamp": {
-        "version": "1.2.0",
-        "description": "- Add qb-inventory (and ps-/lj-inventory), ESX inventory and qb-target support, with item use for every clamp item\n- Move every inventory and target call into the open bridge folder: set `INVENTORY` or `TARGET` there to force one, or add your own\n- Remove `ox_inventory` and `ox_target` as hard dependencies",
+        "version": "1.2.1",
+        "description": "- Change the `lockWheel` default to `false`: the wheel clamp, `denverboot` and `tyreclaw` now stop the car outright instead of letting it drive on a locked wheel (set a number to get that back)",
         "paid": true,
         "changedFiles": [
-            "+bridge/inventory.lua",
-            "+bridge/target.lua",
-            "~!INSTALLATION/README.md",
+            "~bridge/inventory.lua",
+            "~bridge/target.lua",
             "~client/clamp.lua",
-            "~client/service.lua",
-            "~fxmanifest.lua",
-            "~server/clamp.lua"
+            "~config.lua",
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
