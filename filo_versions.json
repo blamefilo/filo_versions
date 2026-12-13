@@ -111,14 +111,15 @@
         ]
     },
     "filo_chat": {
-        "version": "2.1.0",
-        "description": "- Rework the UI in the Filo liquid chrome look: graphite surfaces, silver chrome buttons and highlights, upright sentence-case text, no glows, gradients or scanlines\n- Change the default `accent` and `background` to the liquid chrome colours (`#D9DBE0` / `#141415`). Set your own colours in the branding config to keep your look",
+        "version": "2.2.0",
+        "description": "- Add support for the filo_hud HUD editor (filo_hud replaces filo_ui): the chat can be moved to any corner or edge, and its accent line and message reveal follow the side it sits on\n- Change the chat UI to a minified Vite build and drop the background blur for better performance",
         "paid": true,
         "changedFiles": [
-            "~.gitattributes",
+            "+html/ (11 files)",
+            "~cl_chat.lua",
             "~fxmanifest.lua",
-            "~html/style.css",
-            "~shared/brand.lua"
+            "~server/sv-version.lua",
+            "-webpack.config.js"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
