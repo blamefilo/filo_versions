@@ -405,23 +405,21 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_moneywash": {
-        "version": "1.1.0",
-        "description": "- Add an in-game creator (`/moneywash`, admin) to add, move and edit laundromat machines; they are saved in the database next to `Config.Machines`\n- Add a status screen that floats over the nearest machine with its state, time left and tax (`Config.Status`)\n- Add `filo_gangs` laundering perks: they take points off a machine's tax\n- Change machine blips to follow every machine, including ones added in the creator\n- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
+        "version": "1.2.0",
+        "description": "- Add support for qb-target, qb-inventory (and its ps/lj forks) and ESX inventories: `ox_target` and `ox_inventory` are no longer required\n- Add `Config.Bridge` to choose the framework, inventory, target, notifications, progress bar and text UI\n- Change map blips to be hidden by default: set `blip = true` on a machine in `Config.Machines`, or tick \"Show on map\" in the creator. Machines already saved in the creator keep their blip\n- Change big machines to show the status screen on their own control panel instead of floating above them\n- Change the floating status screen over small machines to sit higher (`Config.Status.lift`)",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/2_items/ox_inventory/items.lua",
-            "+!INSTALLATION/2_items/qb-core/items.lua",
-            "+!INSTALLATION/3_images/laundry_card.png",
-            "+!INSTALLATION/README.md",
-            "+client/cl_creator.lua",
-            "+web/index.html",
-            "+web/status.html",
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
             "~client/cl_machines.lua",
+            "~client/cl_place.lua",
             "~config.lua",
             "~fxmanifest.lua",
+            "~server/sv_bridge.lua",
             "~server/sv_main.lua",
-            "-install/laundry_card.png",
-            "-install/ox_inventory.lua"
+            "~web/index.html"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
