@@ -46,12 +46,19 @@
         "version": "1.0.0"
     },
     "filo_appearance": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** the `sleepless_prompts` text UI option is now `filo_prompts`. Change `Config.TextUI` (or `setr filo_appearance:textui`) to `'filo_prompts'` if you used it\n- Change the key prompt option to use `filo_prompts`",
+        "version": "2.1.0",
+        "description": "- Add support for qb-inventory (and the ps/lj forks), qb-target and other notify, progress and text UI resources, picked with `Config.Bridge` (`'auto'` detects the inventory and target)\n- Change the HUD hiding while the menu is open to use `filo_hud` (`filo_ui` was renamed)\n- Fix other players not seeing your hair fade on servers with `sv_stateBagStrictMode` on\n- Fix the outfit bag sending the inventory busy state to every player while you change",
         "changedFiles": [
-            "~client/bridge/textui.lua",
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "~client/ (6 files)",
             "~config.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~server/framework.lua",
+            "~server/items.lua",
+            "~server/main.lua",
+            "~server/outfitbag.lua"
         ]
     },
     "filo_blips": {
