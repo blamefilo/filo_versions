@@ -267,6 +267,18 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_gangs": {
+        "version": "1.1.0",
+        "description": "- Add `Config.FrameworkGangs` (on by default): on Qbox and QBCore, filo_gangs becomes the framework's only gang list, with no edited core needed\n- `PlayerData.gang` and the framework's gang list always match filo_gangs, also after a restart\n- The framework's own gangs are removed while the server runs\n- `/setgang` to a filo_gangs gang makes the player a member at that rank; other gangs are reverted\n- Players in a framework gang with the same name as a filo_gangs gang join it at their rank on login\n- Fix joining or switching gangs on Qbox leaving the old gang in `PlayerData.gang`",
+        "paid": true,
+        "changedFiles": [
+            "~bridge/sv_bridge.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/main.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_helicam": {
         "version": "1.0.1"
     },
