@@ -243,6 +243,21 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_drugselling": {
+        "version": "1.1.0",
+        "description": "- Add install files in `!INSTALLATION`: items for ox_inventory, qb-core and ESX, and a README\n- Add \"Corner selling\" and \"Offer to someone nearby\" buttons to the ox_inventory item snippets\n- Fix item pictures missing from the deal window when they aren't in ox_inventory's own folder: it now follows `inventory:imagepath` and supports qb-inventory (and its ps/lj forks)",
+        "paid": true,
+        "changedFiles": [
+            "+!INSTALLATION/2_items/esx/items.sql",
+            "+!INSTALLATION/2_items/ox_inventory/items.lua",
+            "+!INSTALLATION/2_items/qb-core/items.lua",
+            "+!INSTALLATION/README.md",
+            "~client/cl_main.lua",
+            "~fxmanifest.lua",
+            "~web/app.js"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_duty": {
         "version": "1.1.0",
         "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
