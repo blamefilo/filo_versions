@@ -315,20 +315,13 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_gangs": {
-        "version": "1.2.0",
-        "description": "- Add an **Add member** button to `/gangadmin`: put an online player in a gang at any rank by server id, without an invite\n- Add target options to base entrances, exits and doors, next to the [E] and [H] prompts (`Config.Interaction = 'marker'` turns them off)\n- Add a private routing bucket for each IPL and shell base, so players inside are separate from the rest of the server\n- Change `Config.Bases.raidJobs` to empty by default, so police no longer enter locked bases. Set `{ police = true }` to allow raids\n- Fix admins walking through locked base entrances: they now only skip the lock with **Go inside** in `/gangadmin`",
+        "version": "1.3.0",
+        "description": "- Rework the 15 preset zones: their borders now follow the real streets, coastline and rivers instead of being squares\n- Change preset zones already in your database to the new shapes on the next start, keeping their owner, influence and running war\n- Zones you renamed, reshaped or drew yourself are left alone\n- Set `Config.Zones.presets = false` before updating to keep the old squares\n- Tags and shops near an old border may now be in a different zone, or in none",
         "paid": true,
         "changedFiles": [
-            "+web/dist/assets/index-C_9aLu1Z.js",
-            "~client/bases.lua",
-            "~client/main.lua",
-            "~config.lua",
+            "~data/zones.lua",
             "~fxmanifest.lua",
-            "~server/bases.lua",
-            "~server/gangs.lua",
-            "~server/garage.lua",
-            "~web/dist/index.html",
-            "-web/dist/assets/index-CzvrCvvL.js"
+            "~server/zones.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
