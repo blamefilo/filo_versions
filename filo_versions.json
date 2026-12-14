@@ -1,18 +1,11 @@
 {
     "filo_admin": {
-        "version": "1.1.0",
-        "description": "- Add Discord posts for every new `/report`, sent to your own webhook\n- Add Discord staff commands (`!players`, `!kick`, `!warn`, `!ban`, `!unban`, `!revive`, `!heal`, `!kill`, `!freeze`, `!announce`, `!reviveall`, `!help`), with ranks taken from Discord roles in `Config.Discord`\n- Add `Config.Bridge` to choose the framework, inventory, notifications and text UI\n- Change giving and removing items to work with any supported inventory; opening inventories still needs `ox_inventory`\n- Change `qbx_core` to an optional dependency; the vehicle tools still need Qbox\n- Fix admins getting kicked by `ox_inventory` when opening evidence lockers or recently used backpacks from the stash list",
+        "version": "1.2.0",
+        "description": "- Change player names in the menu, overhead name tags, map blips, spectate bar, reports, logs and Discord report posts to show the character name with the game name, as `Character Name (game name)`\n- Fix the vehicle repair tool not refuelling vehicles on servers with `sv_stateBagStrictMode` on",
         "changedFiles": [
-            "+bridge/framework.lua",
-            "+bridge/inventory.lua",
-            "+bridge/ui.lua",
-            "+server/discord.lua",
-            "~client/main.lua",
-            "~client/spectate.lua",
             "~client/tools.lua",
-            "~config.lua",
+            "~client/vehicle.lua",
             "~fxmanifest.lua",
-            "~server/inventory.lua",
             "~server/main.lua",
             "~server/players.lua",
             "~server/threads.lua",
