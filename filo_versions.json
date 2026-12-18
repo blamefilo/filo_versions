@@ -196,30 +196,13 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_customers": {
-        "version": "3.0.0",
-        "description": "- **Breaking:** Add `filo_dialog` as a dependency (it ships in this download): `ensure filo_dialog` before filo_customers\n- **Breaking:** Remove `Config.TTS`: voices are set up in `filo_dialog/server/config.lua`, and `Config.Dialogue.tts` / `ttsStaff` switch them on or off\n- Add ox_core, ND_Core and standalone (no framework) support\n- Add `/customerprop` (admin) to line up a customer's bag, drink or food prop in your own hand with object_gizmo\n- Add `Config.ImagePath` for item pictures in the location manager, following the `inventory:imagepath` convar by default\n- Add key prompts while placing points, seats and walk routes, through filo_prompts when it runs (`Config.KeyGuide`)\n- Change seat placement to a see-through customer that sits in the seat and follows the gizmo\n- Change customers to walk their routes without stopping at every node, and the default `Config.WalkMode` to `straight`",
+        "version": "3.0.1",
+        "description": "- Change `/customerprop` to use a built-in object gizmo: object_gizmo is no longer needed",
         "paid": true,
         "changedFiles": [
-            "+client/controlprompts.lua",
-            "+client/propedit.lua",
-            "+web/dist/assets/index-CkvCdNh_.css",
-            "+web/dist/assets/index-D7_EKJE2.js",
-            "~bridge/framework.lua",
-            "~client/creator.lua",
-            "~client/dialogue.lua",
-            "~client/gizmo.lua",
-            "~client/main.lua",
-            "~client/seats.lua",
-            "~config.lua",
-            "~fxmanifest.lua",
-            "~server/main.lua",
-            "~server/prices.lua",
-            "~server/stock.lua",
-            "~web/dist/index.html",
-            "-web/dist/assets/index-D565XYPd.js",
-            "-web/dist/assets/index-kkZ6NSHl.css",
-            "-web/src/talk.css",
-            "-web/src/talk.js"
+            "+client/objectgizmo.lua",
+            "~client/propedit.lua",
+            "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
