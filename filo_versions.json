@@ -316,15 +316,19 @@
         ]
     },
     "filo_firefighter": {
-        "version": "2.2.1",
-        "description": "- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`), so the Cfx escrow accepts them: paste what's inside the braces; the job snippets too",
+        "version": "2.3.0",
+        "description": "- Add `Config.Bridge` (new config key): pick the inventory (ox, qb, ps, lj or the framework's), target (ox_target or qb-target), notifications, progress bars and text UI the fire department uses\n- Fix hose and cannon spray not showing to other players on servers with `sv_stateBagStrictMode` on\n- Remove `ox_inventory` and `ox_target` as hard dependencies",
         "paid": true,
         "changedFiles": [
-            "~!INSTALLATION/2_items/ox_inventory/items.lua",
-            "~!INSTALLATION/2_items/qb-core/items.lua",
-            "~!INSTALLATION/4_job/qb-core.lua",
-            "~!INSTALLATION/4_job/qbx_core.lua",
-            "~fxmanifest.lua"
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "~bridge/client.lua",
+            "~client/ (6 files)",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/points.lua",
+            "~server/water.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
