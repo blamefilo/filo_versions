@@ -505,6 +505,20 @@
         ],
         "download": "https://github.com/filo-studios/filo_namecheck/releases/tag/v1.1.0"
     },
+    "filo_npcpolice": {
+        "version": "2.0.0",
+        "description": "- **Breaking:** the script now needs `ox_lib`: start it before `filo_npcpolice`\n- Add Qbox and ESX support next to QBCore\n- Add `Config.Bridge` (new config key): pick the framework and the notifications (`ox_lib`, `filo_ui`, Qbox, QBCore, ESX, okokNotify) the script uses",
+        "paid": true,
+        "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/ui.lua",
+            "~client/client.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/server.lua"
+        ],
+        "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "filo_outfitbag": {
         "version": "1.1.0",
         "description": "- Add qb-target, qb-inventory (and ps/lj forks), ESX and QBCore support through built-in bridges, picked with the new `Config.Bridge` block (`auto` by default)\n- Add notify and progress choices to `Config.Bridge` (ox_lib by default)\n- Remove the hard ox_target dependency",
