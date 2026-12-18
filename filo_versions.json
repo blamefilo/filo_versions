@@ -476,13 +476,9 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_muffler": {
-        "version": "1.3.0",
-        "description": "- Add `Config.Bridge` to pick the framework, inventory and target (`'auto'` detects what's running) and the notify, progress and text UI resources (ox_lib, filo_ui, filo_textui, qb, ESX, okokNotify)\n- Add qb-target support for \"Manage Muffler\"\n- Change the install and remove progress bars to use `Config.Bridge.progress`",
+        "version": "1.3.1",
+        "description": "- Fix the config shipping with debug output on: `Debug` now defaults to `false`",
         "changedFiles": [
-            "+bridge/ui.lua",
-            "~bridge/core/client.lua",
-            "~bridge/core/shared.lua",
-            "~client/cl-main.lua",
             "~fxmanifest.lua",
             "~shared/sh-config.lua"
         ]
