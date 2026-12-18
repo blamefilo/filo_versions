@@ -706,11 +706,16 @@
         ]
     },
     "filo_thanksgiving": {
-        "version": "2.1.1",
-        "description": "- Fix chairs standing too close to the table\n- Fix players sitting behind the chair instead of on the seat",
+        "version": "2.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework, target and notifications: runs on Qbox, QBCore or ESX with ox_target or qb-target\n- Remove `qbx_core` and `ox_target` as hard dependencies",
         "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
             "~client/main.lua",
-            "~fxmanifest.lua"
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/main.lua"
         ]
     },
     "filo_tow": {
