@@ -447,10 +447,10 @@
         ]
     },
     "filo_multicharacter": {
-        "version": "1.0.3",
-        "description": "- Change `Config.WakeUp` to off by default",
+        "version": "1.0.4",
+        "description": "- Fix the character line-up switching to the gameplay camera when the framework, spawnmanager or a loading screen takes over the camera",
         "changedFiles": [
-            "~config.lua",
+            "~client/scene.lua",
             "~fxmanifest.lua"
         ]
     },
