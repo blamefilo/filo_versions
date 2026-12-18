@@ -180,18 +180,15 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_cooking": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** Remove the lunar_jobscreator import: the creator's **Import** tab, `Config.LunarImport` and `/cookimportlunar` are gone. An old `Config.LunarImport` block is ignored and can be deleted. Stations already imported stay as they are\n- Remove the `seed_lunar_*.sql` files\n- Change the README to plainer wording",
+        "version": "2.1.0",
+        "description": "- Add a built-in gizmo for placing stations and the slot grid: object_gizmo is no longer needed. Drag the arrows to move, the ring to turn, or click the floor to drop it there\n- Add `surface` to each station type in `Config.StationTypes`: where the slot grid sits on the default model, so new stations put food on the grate, cooktop, vats or oven deck instead of on top of the model\n- Change the default slot spacing and levels to fit the default models (two burners on the stove, three oven decks) and allow up to 1.5 m column and row spacing in the creator",
         "paid": true,
         "changedFiles": [
+            "+client/objectgizmo.lua",
             "~client/creator.lua",
             "~config.lua",
             "~fxmanifest.lua",
-            "~server/main.lua",
-            "~web/creator.css",
-            "~web/creator.js",
-            "-seed_lunar_drinks.sql",
-            "-seed_lunar_stations.sql"
+            "~web/creator.js"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
