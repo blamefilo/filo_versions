@@ -593,19 +593,17 @@
         ]
     },
     "filo_radiostation": {
-        "version": "1.1.0",
-        "description": "- Rework the radio tuner and the studio into a new UI, replacing the context menus\n- Add host mix sliders for music and soundboard volume, heard by everyone on the station\n- Change open panels to update live when the station, callers or music change",
+        "version": "1.2.0",
+        "description": "- Add QBCore and ESX support plus qb-inventory (and ps/lj forks) through built-in bridges, picked with the new `Config.Bridge` block (`framework`, `inventory`, `notify`, `textui`)\n- Remove the hard qbx_core dependency",
         "paid": true,
         "changedFiles": [
-            "+web/fonts/BarlowSemiCondensed-Bold.ttf",
-            "+web/fonts/BarlowSemiCondensed-Medium.ttf",
-            "+web/fonts/OFL.txt",
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/ui.lua",
             "~client/main.lua",
+            "~config.lua",
             "~fxmanifest.lua",
-            "~server/main.lua",
-            "~web/app.js",
-            "~web/index.html",
-            "~web/style.css"
+            "~server/main.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
