@@ -710,13 +710,16 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_smoke": {
-        "version": "2.0.1",
-        "description": "- Change the ox_inventory and qb-core item snippets into valid Lua (`return { ... }`), so the Cfx escrow accepts them: paste what's inside the braces",
+        "version": "2.1.0",
+        "description": "- Add qb-inventory (and ps/lj forks) and ESX inventory support through built-in bridges, picked with the new `Config.Bridge` block (`inventory`, `notify`, `progress`)\n- Remove the hard ox_inventory dependency\n- Fix the smoking state not syncing on servers with `sv_stateBagStrictMode` on",
         "paid": true,
         "changedFiles": [
-            "~!INSTALLATION/2_items/ox_inventory/items.lua",
-            "~!INSTALLATION/2_items/qb-core/items.lua",
-            "~fxmanifest.lua"
+            "+bridge/inventory.lua",
+            "+bridge/ui.lua",
+            "~client/cl_main.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/sv_main.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
