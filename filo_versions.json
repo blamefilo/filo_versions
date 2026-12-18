@@ -336,13 +336,14 @@
         "version": "1.0.1"
     },
     "filo_interactions": {
-        "version": "1.1.0",
-        "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
+        "version": "1.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework, inventory and target (`'auto'` detects what's running) and the notify, progress and text UI resources (ox_lib, filo_ui, filo_textui, qb, ESX, okokNotify)\n- Add qb-target support for every interaction\n- Change the on-screen key hints to use `Config.Bridge.textui` (ox_lib by default; set `'filo_textui'` for the old look). 3D hints still use filo_textui when it runs",
         "changedFiles": [
-            "+bridge/core/client.lua",
-            "+bridge/core/server.lua",
-            "+bridge/core/shared.lua",
-            "~client/cl-utils.lua",
+            "+bridge/ui.lua",
+            "~bridge/core/client.lua",
+            "~bridge/core/shared.lua",
+            "~client/ (7 files)",
+            "~config.lua",
             "~fxmanifest.lua"
         ]
     },
