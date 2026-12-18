@@ -548,10 +548,13 @@
         ]
     },
     "filo_police": {
-        "version": "1.1.2",
-        "description": "- Fix players outside the prison carrying or escorting a jailed inmate out through the fence: only `Config.interactions.jobs` can move inmates who have not broken out\n- Update bundled filo_joblib to 1.3.2",
+        "version": "1.2.0",
+        "description": "- Add `Config.Bridge` support: the inventory and target bridges read `inventory` and `target` from a `Bridge` block in the config when it is there\n- Add vehicle trunks, global ped targets and networked entity targets to the qb-inventory and qb-target bridges\n- Fix the radar gun firing like a weapon when you click while holding it\n- Update bundled filo_joblib to 1.4.0",
         "paid": true,
         "changedFiles": [
+            "~bridge/inventory.lua",
+            "~bridge/target.lua",
+            "~client/radar.lua",
             "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
