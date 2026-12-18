@@ -366,11 +366,18 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_jack": {
-        "version": "3.0.2",
-        "description": "- Fix the framework, inventory and target bridge being escrowed: it's open again, so you can switch to or add your own inventory and target",
+        "version": "3.1.0",
+        "description": "- Add `Config.Bridge` to pick the framework, inventory and target (`'auto'` detects what's running) and the notify, progress and text UI resources (ox_lib, filo_ui, filo_textui, qb, ESX, okokNotify)\n- Add custom animations for pumping the jack and turning the release valve\n- Change notifications and the text UI key guide to use the resources set in `Config.Bridge`",
         "paid": true,
         "changedFiles": [
-            "~fxmanifest.lua"
+            "+bridge/ui.lua",
+            "+stream/filo_jack@anims.ycd",
+            "~bridge/core/client.lua",
+            "~bridge/core/shared.lua",
+            "~client/cl-main.lua",
+            "~client/cl-physics.lua",
+            "~fxmanifest.lua",
+            "~shared/sh-config.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
