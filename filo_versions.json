@@ -561,18 +561,11 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_poledance": {
-        "version": "1.1.0",
-        "description": "- Add QBCore and ESX support through built-in bridges, picked with the new `Config.Bridge` block (`framework`, `notify`, `textui`)\n- Fix dancing state not syncing on servers with `sv_stateBagStrictMode` on",
+        "version": "1.1.1",
+        "description": "- Fix the config shipping with debug output on: `Debug` now defaults to `false`",
         "changedFiles": [
-            "+bridge/framework.lua",
-            "+bridge/ui.lua",
-            "~client/client.lua",
-            "~client/rain.lua",
             "~config/config.lua",
-            "~fxmanifest.lua",
-            "~LICENSE",
-            "~server/rain.lua",
-            "~server/server.lua"
+            "~fxmanifest.lua"
         ]
     },
     "filo_police": {
