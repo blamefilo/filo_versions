@@ -716,6 +716,19 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_supplier_app": {
+        "version": "1.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework (`'auto'`, `qbx`, `qb` or `esx`), so the app also runs on qb-core and ESX\n- Change the app page to a minified build that loads faster, with no blur effects behind panels\n- Change `qbx_core` to no longer be a hard dependency",
+        "changedFiles": [
+            "+bridge/framework.lua",
+            "+ui/ (6 files)",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server.lua",
+            "~server/sv-version.lua",
+            "~ui-new/style.css"
+        ]
+    },
     "filo_switch": {
         "version": "1.2.0",
         "description": "- Add `Config.Bridge` to pick the framework (Qbox, QBCore or ESX), notifications and progress bar\n- Change the base pistol and the AP pistol to wear separately: the pistol keeps its durability while the switch is fitted, and the switch item keeps the AP pistol's durability when you take it off",
