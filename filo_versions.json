@@ -146,17 +146,22 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_consumables": {
-        "version": "3.1.0",
-        "description": "- Rework the creator's editor into one scrolling page: a section list on the left to jump around, and a live summary on the right with the item picture, use type, uses, weight and effects\n- Update bundled filo_prompts to 1.2.0",
+        "version": "3.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework, inventory, target, notify, progress and text UI. Works with qbx, qb and ESX, ox_inventory, qb-inventory (and ps/lj forks), ox_target and qb-target. `'auto'` uses whichever is running\n- Change ox_inventory and ox_target from required to optional: any supported inventory and target work\n- Fix holding, drunk and high states not reaching other players on servers with `sv_stateBagStrictMode` on",
         "paid": true,
         "changedFiles": [
-            "+web/dist/assets/index-B_pqxcA1.js",
-            "+web/dist/assets/index-BUX2soP7.css",
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "~bridge/sv_bridge.lua",
+            "~client/ (6 files)",
+            "~config.lua",
             "~fxmanifest.lua",
-            "~web/dist/index.html",
-            "-web/dist/assets/index-CxpDLe6Y.js",
-            "-web/dist/assets/index-D9dZCvKj.css",
-            "-web/src/lib/Chips.svelte"
+            "~server/sv_items.lua",
+            "~server/sv_main.lua",
+            "~server/sv_share.lua",
+            "~server/sv_use.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
