@@ -578,16 +578,16 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_radio": {
-        "version": "1.1.2",
-        "description": "- Move the install files into `!INSTALLATION` (items for ox_inventory and qb-core, item images, README)",
+        "version": "1.2.0",
+        "description": "- Add ESX support and qb-inventory (and ps/lj forks) item checks through built-in bridges, picked with the new `Config.Bridge` block (`framework`, `inventory`, `notify`)\n- Fix the `radio` item not opening the radio on inventories other than ox_inventory",
         "changedFiles": [
-            "+!INSTALLATION/2_items/ox_inventory/items.lua",
-            "+!INSTALLATION/2_items/qb-core/items.lua",
-            "+!INSTALLATION/3_images/radio.png",
-            "+!INSTALLATION/README.md",
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/ui.lua",
+            "~client/main.lua",
             "~config.lua",
             "~fxmanifest.lua",
-            "-install/ox_inventory.lua"
+            "~server/main.lua"
         ]
     },
     "filo_radiostation": {
