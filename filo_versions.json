@@ -703,15 +703,16 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_tricy": {
-        "version": "1.1.0",
-        "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
+        "version": "1.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework, inventory, target, notifications and text UI, with qb-target, QBCore and ESX notify and text UI support\n- Change the rental NPCs to work with qb-target as well as ox_target",
         "changedFiles": [
-            "+bridge/core/client.lua",
-            "+bridge/core/server.lua",
-            "+bridge/core/shared.lua",
-            "~fxmanifest.lua",
-            "~server/sv-version.lua",
-            "-shared/sh-init.lua"
+            "+bridge/ui.lua",
+            "~bridge/core/client.lua",
+            "~bridge/core/shared.lua",
+            "~client/cl-main.lua",
+            "~client/cl-rent.lua",
+            "~config.lua",
+            "~fxmanifest.lua"
         ]
     },
     "filo_tv": {
