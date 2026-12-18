@@ -259,23 +259,19 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_duty": {
-        "version": "1.1.0",
-        "description": "- Add a built-in Qbox, QBCore and ESX bridge, so `community_bridge` is no longer needed",
+        "version": "1.2.0",
+        "description": "- Add `Config.Bridge` to pick the framework, inventory and target (`'auto'` detects what's running) and the notify, progress and text UI resources (ox_lib, filo_ui, filo_textui, qb, ESX, okokNotify)\n- Add qb-target support for duty points\n- Change the duty text UI and notifications to use the resources set in `Config.Bridge` (text UI defaults to `filo_textui`, as before)\n- Fix duty job checks on QBCore and ESX",
         "changedFiles": [
-            "+bridge/core/client.lua",
-            "+bridge/core/server.lua",
-            "+bridge/core/shared.lua",
-            "+server/sv-storage.lua",
+            "+bridge/ui.lua",
+            "~bridge/core/client.lua",
+            "~bridge/core/shared.lua",
+            "~client/cl-creator.lua",
+            "~client/cl-groups.lua",
             "~client/cl-main.lua",
-            "~data/duties.bin",
             "~fxmanifest.lua",
-            "~server/sv-main.lua",
-            "~server/sv-version.lua",
-            "~shared/sh-config.lua",
-            "~shared/sh-init.lua",
-            "-server/storage.lua"
-        ],
-        "download": "https://github.com/filo-studios/filo_duty/releases/tag/v1.1.0"
+            "~server/sv-groups.lua",
+            "~shared/sh-config.lua"
+        ]
     },
     "filo_essentials": {
         "version": "1.1.0",
