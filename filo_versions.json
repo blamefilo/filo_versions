@@ -805,6 +805,25 @@
             "~fxmanifest.lua"
         ]
     },
+    "filo_trucking": {
+        "version": "2.1.0",
+        "description": "- Add `Config.Bridge`: pick the framework, target, notify, progress bar and text UI resource, or leave them on `'auto'`. Runs on qbx, qb-core or ESX with ox_target or qb-target\n- Change `qbx_core` and `ox_target` to no longer be hard dependencies (trucks still spawn through qbx when it runs)",
+        "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "+web/dist/assets/index-CBMLm7H-.css",
+            "+web/dist/assets/index-DjyQ0PaP.js",
+            "+web/dist/icon.svg",
+            "+web/dist/index.html",
+            "~client/app.lua",
+            "~client/main.lua",
+            "~fxmanifest.lua",
+            "~server/main.lua",
+            "~server/sv-version.lua",
+            "~shared/config.lua"
+        ]
+    },
     "filo_tv": {
         "version": "2.0.0",
         "description": "- **Breaking:** `Config.KeyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the guide falls back to ox_lib text UI",
