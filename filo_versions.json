@@ -776,13 +776,19 @@
         "version": "1.0.0"
     },
     "filo_tray": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** `Config.KeyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the guide falls back to ox_lib text UI",
+        "version": "2.1.0",
+        "description": "- Add `Config.Bridge`: pick the inventory, target, notify and text UI resource, or leave them on `'auto'`. Works with ox_inventory or qb-inventory (and ps/lj forks), ox_target or qb-target\n- Add a built-in gizmo for `Edit item offsets`, so `object_gizmo` is no longer needed\n- Change `ox_inventory` and `ox_target` to no longer be hard dependencies",
         "paid": true,
         "changedFiles": [
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "+client/objectgizmo.lua",
+            "~client/cl_main.lua",
             "~client/cl_placer.lua",
             "~config.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~server/sv_main.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
