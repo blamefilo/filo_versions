@@ -354,11 +354,13 @@
         ]
     },
     "filo_itemdrops": {
-        "version": "1.0.1",
-        "description": "- Change the `Config.WeaponRotation` default to `{ pitch = 90.0, roll = 0.0 }`\n- Fix dropped weapons standing upright and clipping into the ground; they now lie flat on their side",
+        "version": "1.1.0",
+        "description": "- Add `Config.Bridge` to pick the notify and text UI resource (`ox_lib`, `filo_ui`, `filo_textui`, qb, ESX or okokNotify)\n- Change the ox_inventory integration guide to plainer wording",
         "paid": true,
         "changedFiles": [
+            "+bridge/ui.lua",
             "~client/drops.lua",
+            "~client/target.lua",
             "~config.lua",
             "~fxmanifest.lua",
             "~INTEGRATION.md"
