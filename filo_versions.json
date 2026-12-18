@@ -829,14 +829,9 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_tricy": {
-        "version": "1.2.0",
-        "description": "- Add `Config.Bridge` to pick the framework, inventory, target, notifications and text UI, with qb-target, QBCore and ESX notify and text UI support\n- Change the rental NPCs to work with qb-target as well as ox_target",
+        "version": "1.2.1",
+        "description": "- Fix the config shipping with debug output on: `Debug` now defaults to `false`",
         "changedFiles": [
-            "+bridge/ui.lua",
-            "~bridge/core/client.lua",
-            "~bridge/core/shared.lua",
-            "~client/cl-main.lua",
-            "~client/cl-rent.lua",
             "~config.lua",
             "~fxmanifest.lua"
         ]
