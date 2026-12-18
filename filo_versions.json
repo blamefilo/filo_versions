@@ -518,19 +518,17 @@
         "version": "1.0.0"
     },
     "filo_plushies": {
-        "version": "3.1.0",
-        "description": "- Add support for qb-inventory, ps-inventory, lj-inventory and the ESX inventory next to ox_inventory: plushie items are made usable automatically on qb-core, qbx and ESX\n- Add editable framework and inventory bridges, so you can add other frameworks and inventories yourself\n- Add ESX items to the install files",
+        "version": "3.2.0",
+        "description": "- Add a built-in object gizmo for `/carryedit`: object_gizmo is no longer needed\n- Add `Config.Bridge.inventory` support: set it in the config to force an inventory without editing the bridge\n- Fix the carried plushie not showing for other players on servers with `sv_stateBagStrictMode` on",
         "paid": true,
         "changedFiles": [
-            "+!INSTALLATION/2_items/esx/items.sql",
-            "+bridge/framework.lua",
-            "+bridge/inventory.lua",
-            "+server/sv_main.lua",
-            "~!INSTALLATION/README.md",
+            "+client/objectgizmo.lua",
+            "~bridge/inventory.lua",
             "~client/cl_carry.lua",
             "~client/cl_main.lua",
             "~config.lua",
-            "~fxmanifest.lua"
+            "~fxmanifest.lua",
+            "~server/sv_main.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
