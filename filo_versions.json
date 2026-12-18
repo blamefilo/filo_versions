@@ -825,9 +825,11 @@
         ]
     },
     "filo_tv": {
-        "version": "2.0.0",
-        "description": "- **Breaking:** `Config.KeyGuide = 'sleepless'` is now `'prompts'` and uses `filo_prompts`. Update your config, or the guide falls back to ox_lib text UI",
+        "version": "2.1.0",
+        "description": "- Add `Config.Bridge`: pick the target, notify and text UI resource. Works with ox_target or qb-target",
         "changedFiles": [
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
             "~client/cl-main.lua",
             "~config.lua",
             "~fxmanifest.lua"
