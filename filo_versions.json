@@ -667,7 +667,19 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_ridehailing": {
-        "version": "1.0.0"
+        "version": "1.1.0",
+        "description": "- Add qb-target support through built-in bridges, picked with the new `Config.Bridge` block (`target`, `notify`, `textui`)\n- Remove the background blur from the phone app",
+        "changedFiles": [
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "+ui/ (69 files)",
+            "~client/cl-utils.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/sv-version.lua",
+            "~ui/package-lock.json",
+            "~ui/src/components/Frame.css"
+        ]
     },
     "filo_robberycreator": {
         "version": "1.2.1",
