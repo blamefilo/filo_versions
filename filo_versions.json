@@ -407,6 +407,17 @@
             "~fxmanifest.lua"
         ]
     },
+    "filo_knockoff": {
+        "version": "1.1.0",
+        "description": "- Add `Config.Bridge` to pick the target and text UI: dropped hats and glasses can be picked up with ox_target or qb-target, and the text UI can be ox_lib, filo_textui, QBCore or ESX",
+        "changedFiles": [
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "~client/cl-main.lua",
+            "~config.lua",
+            "~fxmanifest.lua"
+        ]
+    },
     "filo_loadingscreen": {
         "version": "1.2.0",
         "description": "- Add holiday themes for Halloween, Thanksgiving, Christmas, New Year and Valentine's Day, each with its own colours, greeting and falling snow, leaves, embers, confetti or hearts\n- Add `holiday` to pick a theme by date (`'auto'`), force one by name, or turn them off with `false`\n- Add `holidays` to change each theme's dates, effect and branding, or swap its backgrounds, music, tips and news",
