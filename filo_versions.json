@@ -711,11 +711,16 @@
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "filo_stealwheels": {
-        "version": "3.0.2",
-        "description": "- Fix the framework, inventory and target bridge being escrowed: it's open again, so you can switch to or add your own inventory and target",
+        "version": "3.1.0",
+        "description": "- Add `Config.Bridge` to pick the framework, inventory and target (`'auto'` detects what's running) and the notify, progress and text UI resources (ox_lib, filo_ui, filo_textui, qb, ESX, okokNotify)\n- Change notifications and the fallback wheel progress bar (when filo_bolt is off) to use the resources set in `Config.Bridge`",
         "paid": true,
         "changedFiles": [
-            "~fxmanifest.lua"
+            "+bridge/ui.lua",
+            "~bridge/core/client.lua",
+            "~bridge/core/shared.lua",
+            "~client/cl-editable.lua",
+            "~fxmanifest.lua",
+            "~shared/sh-config.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
