@@ -691,12 +691,11 @@
         "version": "1.0.0"
     },
     "filo_slashtire": {
-        "version": "1.2.0",
-        "description": "- Add an open target bridge: set `TARGET` to force ox_target or qb-target, or add your own target resource\n- Change the slash option to one option for the four wheels, on ox_target and qb-target alike",
+        "version": "1.3.0",
+        "description": "- Add `Config.Bridge = { target = ... }` support in the config to force ox_target or qb-target, without editing the bridge",
         "paid": true,
         "changedFiles": [
-            "+bridge/target.lua",
-            "~client/cl-main.lua",
+            "~bridge/target.lua",
             "~fxmanifest.lua"
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
