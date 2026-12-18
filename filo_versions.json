@@ -216,11 +216,21 @@
         ]
     },
     "filo_doj": {
-        "version": "2.1.0",
-        "description": "- Change the control prompts to use `filo_prompts` when it runs (ox_lib text UI otherwise)",
+        "version": "2.2.0",
+        "description": "- Add `Config.Bridge` (new config key): pick the framework, inventory (ox, qb, ps, lj or the framework's), target (ox_target or qb-target), notifications and text UI the DOJ uses\n- Remove `ox_inventory` and `ox_target` as hard dependencies",
         "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/inventory.lua",
+            "+bridge/target.lua",
+            "+bridge/ui.lua",
+            "~bridge/server.lua",
+            "~client/board.lua",
             "~client/controlprompts.lua",
-            "~fxmanifest.lua"
+            "~client/main.lua",
+            "~client/session.lua",
+            "~config.lua",
+            "~fxmanifest.lua",
+            "~server/ (6 files)"
         ]
     },
     "filo_drugscreator": {
