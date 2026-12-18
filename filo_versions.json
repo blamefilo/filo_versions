@@ -531,6 +531,21 @@
         ],
         "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "filo_poledance": {
+        "version": "1.1.0",
+        "description": "- Add QBCore and ESX support through built-in bridges, picked with the new `Config.Bridge` block (`framework`, `notify`, `textui`)\n- Fix dancing state not syncing on servers with `sv_stateBagStrictMode` on",
+        "changedFiles": [
+            "+bridge/framework.lua",
+            "+bridge/ui.lua",
+            "~client/client.lua",
+            "~client/rain.lua",
+            "~config/config.lua",
+            "~fxmanifest.lua",
+            "~LICENSE",
+            "~server/rain.lua",
+            "~server/server.lua"
+        ]
+    },
     "filo_police": {
         "version": "1.1.2",
         "description": "- Fix players outside the prison carrying or escorting a jailed inmate out through the fence: only `Config.interactions.jobs` can move inmates who have not broken out\n- Update bundled filo_joblib to 1.3.2",
